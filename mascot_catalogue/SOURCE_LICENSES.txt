@@ -1,0 +1,91 @@
+Licenses of the open sources (catalogue of 2026-12-31)
+No image is copied into this repository: every entry points to the original file (GitHub, CDN or the project's site).
+If you reuse one of these images, follow the license of its source.
+
+=== Added in V5 ===
+Fluent Emoji (microsoft/fluentui-emoji): MIT license, Copyright (c) Microsoft Corporation.
+  Keep the copyright notice and the MIT license text.
+
+Noto Emoji (googlefonts/noto-emoji): SIL Open Font License 1.1 (LICENSE file of the repository, Copyright 2013 Google LLC);
+  the README states Apache 2.0 for the tools and most images. Keep the Google notice and the license.
+
+Twemoji (jdecked/twemoji): graphics under CC BY 4.0, code under MIT.
+  Attribution required: "Twemoji, Copyright 2020 Twitter, Inc and other contributors, CC BY 4.0" with a link to the license
+  (https://creativecommons.org/licenses/by/4.0/) and a note of any changes.
+
+Game-icons (game-icons/icons, game-icons.net): CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+  Attribution required per icon: "Icon by <author>, game-icons.net, CC BY 3.0". The author is the icon's folder
+  (Feature_or_series column of the catalogue). Authors of the selected icons:
+  - Delapouite (delapouite.com): 142 icons
+  - Lorc (lorcblog.blogspot.com): 78 icons
+  - Caro Asercion: 22 icons
+  - Skoll: 17 icons
+  - Cathelineau: 9 icons
+  - DarkZaitzev: 5 icons
+  - Carl Olsen: 2 icons
+  - Faithtoken: 1 icon
+  - Kier Heyl: 1 icon
+  - Sbed: 1 icon
+  - sparker: 1 icon
+
+The other repositories added in V5 (Overwatch, Zelda, Warframe, FF XIV, Genshin, Star Rail, Zenless Zone Zero, Pokémon, Superheroes,
+Rick and Morty, Hearthstone, Magic, Minecraft) cover commercial licenses: research data only, linked images.
+
+=== Added in V6 ===
+Open sources, to respect if reused:
+- Egon Elbre's gophers (egonelbre/gophers): CC0, no obligation.
+- Maria Letta's Free Gophers Pack (MariaLetta/free-gophers-pack): CC0, no obligation.
+- Renee French's original gopher (golang-samples/gopher-vector, tenntenn/gopher-stickers): CC BY 3.0.
+  Attribution: "Go gopher designed by Renee French, CC BY 3.0" (+ "stickers by Takuya Ueda" for tenntenn).
+- Ashley McNamara's gophers (ashleymcnamara/gophers): CC BY-NC-SA 4.0. NON-COMMERCIAL USE ONLY:
+  do not use them in a commercial product.
+- Ferris and Corro (aldeka/rustacean.net): CC0 (public domain).
+- Zig mascots (ziglang/logo): CC BY 4.0, attribution "Zig Software Foundation".
+- Duke, the Java mascot (openjdk/duke): BSD license of the OpenJDK Duke project (keep the notice).
+- Phippy and Friends (cncf/artwork): Linux Foundation / CNCF trademarks, use subject to their trademark rules
+  (no use suggesting a partnership). Treat them as a license, not as a free image.
+- SuperTux (SuperTux/supertux): GPL-3 for the game, images under GPL or CC BY-SA depending on the authors (data/AUTHORS).
+- Shattered Pixel Dungeon (00-Evan/shattered-pixel-dungeon): GPL-3.0 (sprite sheets).
+- Duelyst (open-duelyst/duelyst): CC0 (repository released into the public domain by its authors).
+- Robohash (e1ven/Robohash): set1 Zikri Kader CC BY 3.0/4.0, set2 Hrvoje Novakovic CC BY 3.0, set3 Julian Peter Arias CC BY 3.0,
+  set4 David Revoy CC BY 4.0, set6 OceanSlim CC0. Credit the author of the set.
+- DiceBear (dicebear/dicebear): bottts by Pablo Stanley (free for personal and commercial use), fun-emoji by Davis Uche CC BY 4.0,
+  croodles by vijay verma CC BY 4.0, thumbs by DiceBear CC0.
+- Superpowers asset packs (sparklinlabs/superpowers-asset-packs): CC0.
+- Firefox Emoji (mozilla/fxemoji): CC BY 4.0, attribution "Firefox Emoji, Mozilla Foundation".
+- Blobmoji (C1710/blobmoji): Apache 2.0 (images), keep the notice and the license.
+- Emojitwo (EmojiTwo/emojitwo): CC BY 4.0, attribution "Emojitwo (based on EmojiOne 2)".
+- Tossface (toss/tossface): Toss's own license (https://toss.im/tossface/copyright): free use, but no sale of the emoji set
+  itself and no unauthorized modification. Avoid it for a derived product.
+- SerenityOS Emoji (SerenityOS/serenity): BSD 2-clause, keep the copyright notice.
+
+Commercial licenses added in V6 (research only, nothing is published): Pokémon (tcgdex cards, Showdown forms),
+Monster Hunter World, Teamfight Tactics (Little Legends, Riot Games), Heroes of the Storm (Blizzard).
+
+=== Added in V7 ===
+- Potter DB (danielschuster-muc/potter-db): MIT code; data read from api.potterdb.com; images hosted by Fandom (Harry Potter Wiki),
+  Warner Bros. / Wizarding World characters: commercial license, research only.
+- Marvel Champions (zzorba/marvelsdb-json-data): no repository license; card scans from marvelcdb.com, Marvel / Fantasy Flight art.
+- Star Wars Unlimited (Team-Zura/swu-cards-json): CC0 data; card images hosted by swu-db.com, Disney / Lucasfilm / FFG art.
+- Comics · FiveThirtyEight (fivethirtyeight/data, comic-characters): CC BY 4.0, attribution "FiveThirtyEight, Marvel Wikia and DC Wikia data (2014)".
+  Names only, no image.
+- Italian Brainrot (balaboom123/awesome-italian-brainrot): CC0 index; each image keeps its original rights (Commons: license given
+  in the Feature_or_series column, otherwise Namuwiki / Fandom / Miraheze). Several names (Tung Tung Tung Sahur in particular) are
+  subject to trademark filings.
+- Dungeons & Dragons · SRD (5e-bits/5e-database): MIT code, SRD 5.1 content under OGL 1.0a / CC BY 4.0 (Wizards of the Coast);
+  images served by dnd5eapi.co, origin not documented.
+- Mascots · Wikidata: CC0 data; Wikimedia Commons images, each file under its own license (see the file page); characters often
+  protected by trademarks (clubs, Olympics, companies).
+
+
+V9 sources (2026-12-31)
+- Anime & Manga · Fandom wikis: metadata from mrzjy/AnimeMangaCharacters-247K (CC BY 4.0, https://huggingface.co/datasets/mrzjy/AnimeMangaCharacters-247K),
+  taken from Fandom wiki pages. Wiki text is CC BY-SA; images stay on static.wikia.nocookie.net under the rights of each wiki and owner.
+- Characters · Sidmaz666 dataset: https://github.com/Sidmaz666/character-dataset (no license file); images linked from the repository.
+- Anime · HatsuSumi database: https://github.com/HatsuSumi/anime-character-database (no license file); avatars linked from imgdb.cn.
+- Anime · AniList: Data from AniList (https://anilist.co). AniList is a third-party service; its data is used under a commercial authorisation
+  granted to Bluechou, within the AniList API terms and rate limits. This does not imply any endorsement of Mascodex by AniList.
+  Characters, artwork and images remain the property of their respective owners; images stay on s4.anilist.co.
+- Fictional characters · Wikidata, Mascots · Wikidata: Wikidata data is CC0 (https://www.wikidata.org/wiki/Wikidata:Licensing).
+  Images are linked from Wikimedia Commons (Special:FilePath); each file has its own free license and author, see its file page.
+No dataset or image is copied into this repository or onto our servers.

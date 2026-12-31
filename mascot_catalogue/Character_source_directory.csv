@@ -1,0 +1,269 @@
+﻿Franchise;Type;Name;URL;Key_required;Images;Used_in_catalogue;Note
+(unassigned);repository;AniList/docs;https://github.com/AniList/docs;no;no or unusable;no;GraphQL documentation without local entries
+(unassigned);repository;dcstll/apisanrio;https://github.com/dcstll/apisanrio;no;no or unusable;no;App without a published MongoDB database, official Sanrio portraits added separately
+(unassigned);repository;gatheringhallstudios/MHWorldDatabase;https://github.com/gatheringhallstudios/MHWorldDatabase;no;no or unusable;no;V6 · Android app: same monster icons as MHWorldData (app/src/main/assets/monsters), not duplicated
+(unassigned);repository;jikan-me/jikan;https://github.com/jikan-me/jikan;no;no or unusable;no;V5 · MyAnimeList client/scraper without data or images: recorded for reference, no entries
+(unassigned);repository;kieuphan4/animal-crossing-villagers;https://github.com/kieuphan4/animal-crossing-villagers;no;no or unusable;no;ACNH API client unreachable, Norviah icons added separately
+(unassigned);repository;Leanny/leanny.github.io;https://github.com/Leanny/leanny.github.io;no;no or unusable;no;V5 · Splatoon data (weapons, gear, parameters) and Pokémon Sword/Shield icons: no usable character portrait, nothing added
+(unassigned);repository;ricosandyca/pokedex;https://github.com/ricosandyca/pokedex;no;no or unusable;no;PokéAPI client without its own database
+(unassigned);repository;sxdiqsf/onepiece-api;https://github.com/sxdiqsf/onepiece-api;key required;no or unusable;no;Documentation only, the service requires a key
+Amiibo;repository;N3evin/AmiiboAPI;https://github.com/N3evin/AmiiboAPI;no;yes;yes (V3 collection source);V3 source kept · Amiibo
+Amiibo;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/N3evin/AmiiboAPI/master/database/amiibo.json;no;yes;yes (932 entries);Collection source
+Animal Crossing;API;Nookipedia API;https://api.nookipedia.com/;yes (free key on request);yes;no;Returns 401 without a key: request one on nookipedia.com if needed
+Animal Crossing;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Villagers.json;no;yes;yes (477 entries);Collection source
+Animal Crossing · Animal Crossing · Wildlife;repository;Norviah/animal-crossing;https://github.com/Norviah/animal-crossing;no;yes;yes (V3 collection source);V3 source kept · Animal Crossing · Animal Crossing · Wildlife
+Animal Crossing · Wildlife;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Fish.json;no;yes;yes (200 entries);Collection source
+Animal Crossing · Icons;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Villagers.json;no;yes;yes (413 entries);Collection source
+Anime;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/Yuyusukii/anime-characters-79k/main/personagens79086.json;no;yes;yes (74107 entries);Collection source
+Anime;repository;Yuyusukii/anime-characters-79k;https://github.com/Yuyusukii/anime-characters-79k;no;yes;yes (V3 collection source);V3 source kept · Anime
+Anime supplement;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/arda-/anime-character-offline-database/prod/latest/characters.min.json;no;yes;yes (543 entries);Collection source
+Anime · Anime supplement;repository;arda-/anime-character-offline-database;https://github.com/arda-/anime-character-offline-database;no;yes;yes (V3 collection source);V3 source kept · Anime · Anime supplement
+Arknights;repository;Aceship/Arknight-Images;https://github.com/Aceship/Arknight-Images;no;yes;yes (V3 collection source);V3 source kept · Arknights
+Arknights;repository;Kengxxiao/ArknightsGameData_YoStar;https://github.com/Kengxxiao/ArknightsGameData_YoStar;no;yes;yes (V3 collection source);V3 source kept · Arknights
+Arknights;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData_YoStar/main/en_US/gamedata/excel/character_table.json;no;yes;yes (339 entries);Collection source
+Asterix;official site;asterix.com;https://asterix.com/wp-json/wp/v2/personnages?per_page=100&page=1&_embed;no;yes;yes (216 entries);Collection source
+Aurora;API;auroragift.com;https://auroragift.com/products.json?limit=250;no;yes;yes (2106 entries);Collection source
+Avatar · The Last Airbender;API;last-airbender-api.fly.dev;https://last-airbender-api.fly.dev/api/v1/characters?perPage=1000;no;yes;yes (483 entries);Collection source
+Barbapapa;official site;barbapapa.com;https://www.barbapapa.com/;no;yes;yes (10 entries);Whole family already present
+Barbapapa;official site;www.barbapapa.com;https://www.barbapapa.com/barbapapa-est-le-papa-de-la-famille-fr/;no;yes;yes (10 entries);Collection source
+Bellzi;API;bellzi.com;https://bellzi.com/products.json?limit=250;no;yes;yes (182 entries);Collection source
+Blobmoji;repository;github.com;https://github.com/C1710/blobmoji;no;yes;yes (391 entries);Collection source
+Blue Archive;API;schaledb.com;https://schaledb.com/data/en/students.json;no;yes;yes (286 entries);Collection source
+Bluey;official site;www.bluey.tv;https://www.bluey.tv/characters/;no;yes;yes (107 entries);Collection source
+SpongeBob SquarePants;official site;nick.com;https://www.nick.com/shows/spongebob-squarepants;no;yes;no;Games and videos page, no character entries
+SpongeBob SquarePants;wiki;Encyclopedia SpongeBobia (Fandom);https://spongebob.fandom.com/;no;yes;no;Fandom anti-bot check
+Bob’s Burgers;API;bobsburgers-api.herokuapp.com;https://bobsburgers-api.herokuapp.com/characters/;no;yes;yes (598 entries);Collection source
+Brawl Stars;API;api.brawlapi.com;https://api.brawlapi.com/v1/brawlers;no;yes;yes (109 entries);Collection source
+Clash Royale;repository;royaleapi.github.io;https://royaleapi.github.io/cr-api-data/json/cards.json;no;yes;yes (87 entries);Collection source
+Clash Royale;repository;RoyaleAPI/cr-api-assets;https://github.com/RoyaleAPI/cr-api-assets;no;yes;yes (V3 collection source);V3 source kept · Clash Royale
+Counter-Strike 2;repository;ByMykel/CSGO-API;https://github.com/ByMykel/CSGO-API;no;yes;yes (V3 collection source);V3 source kept · Counter-Strike 2
+Counter-Strike 2;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/agents.json;no;yes;yes (63 entries);Collection source
+DiceBear;repository;github.com;https://github.com/dicebear/dicebear;no;yes;yes (40 entries);Collection source
+Digimon;API;Digimon API (vercel);https://digimon-api.vercel.app/api/digimon;no;yes;no;Duplicate of digi-api.com, already used (Digimon, 1,488 entries)
+Digimon;repository;guitaripod/digidex;https://github.com/guitaripod/digidex;no;yes;yes (V3 collection source);V3 source kept · Digimon
+Digimon;repository;MetalKid/DigimonWorld2_Database;https://github.com/MetalKid/DigimonWorld2_Database;no;yes;yes (103 entries);Digimon World 2 stats matched by name
+Digimon;repository;natheus/digidex;https://github.com/natheus/digidex;no;yes;yes (1488 entries);Digi-API used by the client, matched by URL
+Digimon;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/guitaripod/digidex/master/data/index.json;no;yes;yes (1488 entries);Collection source
+Digimon · Cards;API;digimoncard.io;https://digimoncard.io/api-public/search.php?type=Digimon;no;yes;yes (3385 entries);Collection source
+Digimon · Encyclopedia;repository;niamu/digimon-reference;https://github.com/niamu/digimon-reference;no;yes;yes (3 entries);Samples and portraits from the Digimon Web site, full index unavailable
+Digimon · Encyclopedia;official site;digimon.net;https://digimon.net/reference/detail.php?directory_name=panoptemon;no;yes;yes (3 entries);Collection source
+Digimon · Wikimon;repository;lorenzo-stacchio/Digimon_Dataset;https://github.com/lorenzo-stacchio/Digimon_Dataset;no;yes;yes (1550 entries);Wikimon visual list cited by the repository, Drive archive not imported
+Digimon · Wikimon;wiki;wikimon.net;https://wikimon.net/Abbadomon;no;yes;yes (1550 entries);Collection source
+Disney;API;api.disneyapi.dev;https://api.disneyapi.dev/character?pageSize=10000;no;yes;yes (9624 entries);Collection source
+Disney Lorcana;API;lorcanajson.org;https://lorcanajson.org/files/current/en/allCards.json;no;yes;yes (2710 entries);Collection source
+Dofus;API;api.dofusdb.fr;https://api.dofusdb.fr/monsters?$limit=50;no;yes;yes (2442 entries);Collection source
+Dota 2;API;api.opendota.com;https://api.opendota.com/api/heroStats;no;yes;yes (128 entries);Collection source
+Dragon Ball;API;dragonball-api.com;https://dragonball-api.com/api/characters?limit=100;no;yes;yes (58 entries);Collection source
+Dragon Ball;API;dragonball-api.com;https://dragonball-api.com/api/characters;no;yes;yes;58 characters and 42 transformations: all already in the catalogue
+Dragon Ball;repository;eiberham/dragonball;https://github.com/eiberham/dragonball;no;yes;yes (7 entries);V6 · Kids licenses supplement · 9 Dragon Ball characters: images on the old vignette.wikia domain, offline: matching only
+Dragon Ball;repository;magomes-dev/db-api-br;https://github.com/magomes-dev/db-api-br;no;yes;yes (8 entries);V6 · Kids licenses supplement · 10 Dragon Ball characters, Bandai Namco images offline: matching only
+Dragon Ball transformations;API;dragonball-api.com;https://dragonball-api.com/api/transformations?limit=100;no;yes;yes (42 entries);Collection source
+Duelyst;repository;github.com;https://github.com/open-duelyst/duelyst;no;yes;yes (105 entries);Collection source
+Emojitwo;repository;github.com;https://github.com/EmojiTwo/emojitwo;no;yes;yes (215 entries);Collection source
+Fate · Servants;API;api.atlasacademy.io;https://api.atlasacademy.io/export/NA/basic_servant.json;no;yes;yes (423 entries);Collection source
+FF Brave Exvius;repository;aEnigmatic/ffbe;https://github.com/aEnigmatic/ffbe;no;yes;yes (V3 collection source);V3 source kept · FF Brave Exvius
+FF Brave Exvius;repository;lyrgard/ffbeEquip;https://github.com/lyrgard/ffbeEquip;no;yes;yes (V3 collection source);V3 source kept · FF Brave Exvius
+FF Brave Exvius;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/aEnigmatic/ffbe/master/units.json;no;yes;yes (1194 entries);Collection source
+FF XIV · Minions;API;ffxivcollect.com;https://ffxivcollect.com/api/minions;no;yes;yes (588 entries);Collection source
+FF XIV · Minions, FF XIV · Mounts;repository;xivapi/ffxiv-datamining;https://github.com/xivapi/ffxiv-datamining;no;yes;yes (944 entries);V5 · Companion.csv and Mount.csv, matched by name with ffxivcollect, large icon = Icon + 64000 via v2.xivapi.com
+FF XIV · Mounts;API;ffxivcollect.com;https://ffxivcollect.com/api/mounts;no;yes;yes (356 entries);Collection source
+FF XIV · Triple Triad;API;ffxivcollect.com;https://ffxivcollect.com/api/triad/cards;no;yes;yes (475 entries);Collection source
+Firefox Emoji;repository;github.com;https://github.com/mozilla/fxemoji;no;yes;yes (165 entries);Collection source
+Fluent Emoji;repository;github.com;https://github.com/microsoft/fluentui-emoji;no;yes;yes (398 entries);Collection source
+Fortnite;API;fortnite-api.com;https://fortnite-api.com/v2/cosmetics/br;no;yes;yes (3048 entries);Collection source
+Gabby’s Dollhouse;official site;www.gabbysdollhouse.com;https://www.gabbysdollhouse.com/characters;no;yes;yes (11 entries);Collection source
+Game-icons;repository;github.com;https://github.com/game-icons/icons;no;yes;yes (272 entries);Collection source
+Genshin Impact;repository;github.com;https://github.com/genshindev/api;no;yes;yes (122 entries);Collection source
+Genshin Impact, Zenless Zone Zero;repository;EnkaNetwork/API-docs;https://github.com/EnkaNetwork/API-docs;no;yes;yes (176 entries);V5 · Genshin (characters.json + loc.json), Star Rail (honker_characters.json), Zenless Zone Zero (zzz/avatars.json), enka.network/ui images
+Gloomy Bear;API;gloomybearstore.com;https://gloomybearstore.com/products.json?limit=250;no;yes;yes (26 entries);Collection source
+Gophers (Go);repository;ashleymcnamara/gophers;https://github.com/ashleymcnamara/gophers;no;yes;yes (110 entries);V6 · Step 1 · CC BY-NC-SA 4.0 (NON-commercial use only) · gopher illustrations at the repository root, collage skipped
+Gophers (Go);repository;github.com;https://github.com/egonelbre/gophers;no;yes;yes (438 entries);Collection source
+Gophers (Go);repository;golang-samples/gopher-vector;https://github.com/golang-samples/gopher-vector;no;yes;yes (4 entries);V6 · Step 2 · Renee French, CC BY 3.0 · official gopher in 4 views
+Gophers (Go);repository;MariaLetta/free-gophers-pack;https://github.com/MariaLetta/free-gophers-pack;no;yes;yes (153 entries);V6 · Step 2 · CC0 · characters, goroutines and PNG illustrations
+Gophers (Go);repository;tenntenn/gopher-stickers;https://github.com/tenntenn/gopher-stickers;no;yes;yes (36 entries);V6 · Step 2 · CC BY 3.0 (Renee French's gopher) · 36 expression stickers
+Guild Wars 2 · Pets;API;api.guildwars2.com;https://api.guildwars2.com/v2/pets?ids=all&lang=fr;no;yes;yes (66 entries);Collection source
+Guild Wars 2 · Miniatures;API;api.guildwars2.com;https://api.guildwars2.com/v2/minis?ids=all&lang=fr;no;yes;yes (993 entries);Collection source
+Guild Wars 2 · Mounts;API;api.guildwars2.com;https://api.guildwars2.com/v2/mounts/skins?ids=all&lang=fr;no;yes;yes (489 entries);Collection source
+GUND;API;gund.com;https://gund.com/products.json?limit=250;no;yes;yes (145 entries);Collection source
+Hanyu · World Character Summit;official site;gotouchi-chara.jp;https://gotouchi-chara.jp/hanyu2026/chara.html;no;yes;yes (541 entries);Collection source
+Harry Potter;API;hp-api (KostaSav);https://hp-api.onrender.com/api/characters;no;yes (few);yes;"Data taken from the KostaSav/hp-api repository; server asleep (503) when checked"
+Harry Potter;repository;fedeperin/potterapi;https://github.com/fedeperin/potterapi;no;yes;yes (25 entries);V6 · Kids licenses supplement · MIT (code) · 25 Harry Potter character illustrations: 11 new, 14 matched by name
+Harry Potter;repository;KostaSav/hp-api;https://github.com/KostaSav/hp-api;no;yes;yes (25 entries);V6 · Step 2 · source already used by the Harry Potter collection: entries matched, none new
+Harry Potter;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/KostaSav/hp-api/master/data/characters.json;no;yes;yes (36 entries);Collection source
+Hearthstone;API;api.hearthstonejson.com;https://api.hearthstonejson.com/v1/latest/frFR/cards.collectible.json;no;yes;yes (5677 entries);Collection source
+Hearthstone;repository;HearthSim/hsdata;https://github.com/HearthSim/hsdata;no;yes;yes (5677 entries);V5 · CardDefs.xml (build 260747): existing entries matched by CardID, no collectible minion missing
+Hearthstone · Battlegrounds;API;api.hearthstonejson.com;https://api.hearthstonejson.com/v1/latest/enUS/cards.json;no;yes;yes (2748 entries);Collection source
+Heroes of the Storm;repository;github.com;https://github.com/HeroesToolChest/heroes-images;no;yes;yes (91 entries);Collection source
+Honkai Star Rail;repository;Mar-7th/StarRailRes;https://github.com/Mar-7th/StarRailRes;no;yes;yes (V3 collection source);V3 source kept · Honkai Star Rail
+Honkai Star Rail;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/index_new/en/characters.json;no;yes;yes (101 entries);Collection source
+Kirby;wiki;WiKirby (NIWA);https://wikirby.com/w/api.php;no;yes;yes;MediaWiki API allowed by robots.txt (10 s crawl delay respected): characters, enemies, Waddle Dees
+Kirby;wiki;wikirby.com;https://wikirby.com/wiki/Category:Characters;no;yes;yes (310 entries);Collection source
+PAW Patrol;official site;Nick Jr. / Nickelodeon;https://www.nickjr.com/;no;yes;no;No usable character directory
+PAW Patrol;official site;Paramount Press Express;https://www.paramountpressexpress.com/;yes (press account);yes;no;Press area with registration: excluded
+PAW Patrol;official site;Paramount+;https://www.paramountplus.com/;yes (subscription);yes;no;Login required: excluded
+PAW Patrol;official site;pawpatrol.com;https://www.pawpatrol.com/en-us;no;yes;yes (9 V4 entries);The characters page no longer exists (Dino Rescue redesign): nothing new
+PAW Patrol;official site;www.pawpatrol.com;https://www.pawpatrol.com/characters;no;yes;yes (9 entries);Collection source
+PAW Patrol;wiki;PAW Patrol Wiki (Fandom);https://pawpatrol.fandom.com/;no;yes;no;Fandom returns a Cloudflare anti-bot check: not used
+League of Legends;API;ddragon.leagueoflegends.com;https://ddragon.leagueoflegends.com/cdn/15.24.1/data/en_US/championFull.json;no;yes;yes (172 entries);Collection source
+The Muppets;official site;muppets.disney.com;https://muppets.disney.com/characters;no;yes;yes (21 entries);Collection source
+The Smurfs;official site;www.smurf.com;https://www.smurf.com/en;no;yes;yes (29 entries);Collection source
+The Simpsons;API;thesimpsonsapi.com;https://thesimpsonsapi.com/api/characters;no;yes;yes (1182 entries);Collection source
+LINE FRIENDS and BT21;API;store.linefriends.com;https://store.linefriends.com/products.json?limit=250;no;yes;yes (335 entries);Collection source
+LoL skins;API;ddragon.leagueoflegends.com;https://ddragon.leagueoflegends.com/cdn/15.24.1/data/en_US/championFull.json;no;yes;yes (1865 entries);Collection source
+Magic · Creatures;API;api.scryfall.com;https://api.scryfall.com/bulk-data/oracle-cards;no;yes;yes (20195 entries);Collection source
+Magic · Creatures;repository;mtgjson/mtgjson;https://github.com/mtgjson/mtgjson;no;yes;yes (19808 entries);V5 · Code only in the repository: csv/cards.csv + cardIdentifiers.csv data from mtgjson.com, missing creatures by name, Scryfall images
+Mario;wiki;Super Mario Wiki (NIWA);https://www.mariowiki.com/;no;yes;yes;Mario game galleries (V1/V2)
+Mario Kart 8 Deluxe;wiki;www.mariowiki.com;https://www.mariowiki.com/Gallery:Mario_Kart_8_Deluxe;no;yes;yes (92 entries);Collection source
+Mario Kart World;wiki;www.mariowiki.com;https://www.mariowiki.com/Gallery:Mario_Kart_World;no;yes;yes (24 entries);Collection source
+Open source mascots;repository;cncf/artwork;https://github.com/cncf/artwork;no;yes;yes (20 entries);V6 · Step 2 · Phippy and Friends (Kubernetes) + Kubeflow Pipelines mascot · Linux Foundation trademark rules
+Open source mascots;repository;github.com;https://github.com/aldeka/rustacean.net;no;yes;yes (48 entries);Collection source
+Open source mascots;repository;openjdk/duke;https://github.com/openjdk/duke;no;yes;yes (19 entries);V6 · Step 2 · Duke, the Java mascot (OpenJDK Duke project, BSD license) · SVG vectors and PNG renders
+Open source mascots;repository;ziglang/logo;https://github.com/ziglang/logo;no;yes;yes (3 entries);V6 · Step 2 · Zig mascots (Ziggy, Zero, Carmen) under CC BY 4.0
+Minecraft;repository;PrismarineJS/minecraft-data;https://github.com/PrismarineJS/minecraft-data;no;yes;yes (75 entries);V5 · entities.json 26.1 (passive and hostile mobs), minecraft.wiki faces checked one by one (12 not found, skipped)
+Minecraft;wiki;minecraft.wiki;https://minecraft.wiki/w/Mob;no;yes;yes (129 entries);Collection source
+Minions · Despicable Me;official site;illumination.com;https://www.illumination.com/;no;yes;no;No usable characters page
+Minions · Despicable Me;wiki;Despicable Me Wiki (Fandom);https://despicableme.fandom.com/;no;yes;no;Fandom anti-bot check
+Miraculous;official site;miraculous.com;https://miraculous.com/characters/ladybug/;no;yes;yes (23 entries);Collection source
+Miraculous;official site;miraculous.com;https://miraculous.com/characters/;no;yes;yes;"robots.txt: use=reference; 2 new, the rest already present"
+Mr. Men Little Miss;official site;mrmen.com;https://mrmen.com/pages/characters;no;yes;yes (95 entries);Collection source
+Monster Hunter World;repository;github.com;https://github.com/gatheringhallstudios/MHWorldData;no;yes;yes (87 entries);Collection source
+My Little Pony;API;ponyapi.net;https://ponyapi.net/v1/character/all;no;yes;yes (50 entries);Collection source
+Naruto;API;dattebayo-api.onrender.com;https://dattebayo-api.onrender.com/characters?limit=2000;no;yes;yes (1341 entries);Collection source
+Naruto · Portraits;repository;github.com;https://github.com/sriniously/narutodb-website;no;yes;yes (68 entries);Collection source
+Naruto, Naruto · Portraits;repository;sriniously/narutodb-website;https://github.com/sriniously/narutodb-website;no;yes;yes (1409 entries);Naruto portraits and matches by URL
+Neopets;official site;www.neocolours.me.uk;https://www.neocolours.me.uk/viewpet.php?colour=all&species=acara&pose=happy+male;no;yes;yes (4024 entries);Collection source
+Nexomon;repository;github.com;https://github.com/Owen-Splat/Nexomon-Extinction-Database;no;yes;yes (381 entries);Collection source
+Noto Emoji;repository;github.com;https://github.com/googlefonts/noto-emoji;no;yes;yes (404 entries);Collection source
+One Piece;API;One Piece API;https://api.api-onepiece.com/v2/characters/en;no;no;no;"786 characters without an image; One Piece already present through the cards"
+One Piece · Cards;API;optcgapi.com;https://optcgapi.com/api/allSetCards/;no;yes;yes (3312 entries);Collection source
+One Piece · Crew;repository;github.com;https://github.com/mayorbcode/anime-characters-API;no;yes;yes (10 entries);Collection source
+Open5e;API;api.open5e.com;https://api.open5e.com/v1/monsters/?limit=4000;no;yes;yes (12 entries);Collection source
+OpenMoji;repository;hfg-gmuend/openmoji;https://github.com/hfg-gmuend/openmoji;no;yes;yes (V3 collection source);V3 source kept · OpenMoji
+OpenMoji;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/data/openmoji.json;no;yes;yes (161 entries);Collection source
+Overwatch;API;overfast-api.tekrop.fr;https://overfast-api.tekrop.fr/heroes;no;yes;yes (55 entries);Collection source
+Overwatch;repository;TeKrop/overfast-api;https://github.com/TeKrop/overfast-api;no;yes;yes (55 entries);V5 · Public API overfast-api.tekrop.fr/heroes, portraits on the Blizzard CDN · Overwatch license
+Palm Pals;API;palmpals.com;https://palmpals.com/products.json?limit=250;no;yes;yes (636 entries);Collection source
+Palworld;official site;palworld.gg;https://palworld.gg/pals;no;yes;yes (288 entries);Collection source
+Palworld · Icons;repository;github.com;https://github.com/ICSharperNow/palworld-breeding-calculator;no;yes;yes (277 entries);Collection source
+Palworld · Paldex;repository;github.com;https://github.com/mlg404/palworld-paldex-api;no;yes;yes (137 entries);Collection source
+Peanuts;official site;peanuts.com;https://www.peanuts.com/;no;yes;yes (12 entries);The /characters page returns 404
+Peanuts;official site;www.peanuts.com;https://www.peanuts.com/about/charlie-brown;no;yes;yes (12 entries);Collection source
+Peppa Pig;official site;www.peppapig.com;https://www.peppapig.com/en-us/characters;no;yes;yes (18 entries);Collection source
+Pikmin;wiki;Pikipedia (NIWA);https://www.pikminwiki.com/;no;yes;no;robots.txt forbids api.php: not used
+Pixar (Toy Story, Cars, Monsters, Inc., Inside Out);API;Disney API;https://api.disneyapi.dev/character;no;yes;yes (Disney collection);"Few Pixar characters (Buzz Lightyear missing); Pixar also present through Disney Lorcana"
+Pixar (Toy Story, Cars, Monsters, Inc., Inside Out);official site;pixar.com;https://www.pixar.com/;no;yes;no;"Film pages without a character directory; /api/ forbidden by robots.txt"
+Pixar (Toy Story, Cars, Monsters, Inc., Inside Out);wiki;Pixar Wiki (Fandom);https://pixar.fandom.com/;no;yes;no;Fandom anti-bot check
+Pokémon;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon.csv;no;yes;yes (1025 entries);Collection source
+Pokémon;repository;veekun/pokedex;https://github.com/veekun/pokedex;no;yes;yes (898 entries);V5 · Species CSV without images: matched by Pokédex number only
+Pokémon forms;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon.csv;no;yes;yes (337 entries);Collection source
+Pokémon forms;repository;smogon/pokemon-showdown;https://github.com/smogon/pokemon-showdown;no;yes;yes (314 entries);"V6 · Step 1 · special forms missing from Pokémon, Pokémon forms and Pokémon · Pixels, play.pokemonshowdown.com sprites (dex, else home); custom forms (CAP) skipped"
+Pokémon · Cards;repository;github.com;https://github.com/PokemonTCG/pokemon-tcg-data/tree/master/cards/en;no;yes;yes (23145 entries);Collection source
+Pokémon · Cards;repository;PokemonTCG/pokemon-tcg-data;https://github.com/PokemonTCG/pokemon-tcg-data;no;yes;yes (V3 collection source);V3 source kept · Pokémon · Cards
+Pokémon · Cards;repository;tcgdex/cards-database;https://github.com/tcgdex/cards-database;no;yes;yes (21495 entries);V6 · Step 1 · api.tcgdex.net API (en, fr, ja): duplicates removed by normalized card ID (sv01-001 = sv1-1), Pokémon cards only (trainers and energies skipped), French name in Title_FR, Japanese cards with an image added
+Pokémon · Pixels;repository;github.com;https://github.com/Purukitto/pokemon-data.json;no;yes;yes (1329 entries);Collection source
+Pokémon · Pixels;repository;msikma/pokesprite;https://github.com/msikma/pokesprite;no;yes;yes (1328 entries);V5 · Gen 8 box icons, forms added (431), species matched by name with Pokémon · Pixels
+Pokémon · Pokémon forms;repository;PokeAPI/pokeapi;https://github.com/PokeAPI/pokeapi;no;yes;yes (V3 collection source);V3 source kept · Pokémon · Pokémon forms
+Pokémon · Pokémon forms;repository;PokeAPI/sprites;https://github.com/PokeAPI/sprites;no;yes;yes (V3 collection source);V3 source kept · Pokémon · Pokémon forms
+Pokémon, Pokémon forms;repository;PokeAPI/api-data;https://github.com/PokeAPI/api-data;no;yes;yes (1347 entries);Matched by Pokédex number, four forms without a verified illustration
+Pokémon, Pokémon forms;repository;wonghin/pokedex-vue-pwa;https://github.com/wonghin/pokedex-vue-pwa;no;yes;yes (1277 entries);IDs from the demo file
+Pokémon, Pokémon · Pixels;repository;Purukitto/pokemon-data.json;https://github.com/Purukitto/pokemon-data.json;no;yes;yes (1796 entries);Types, Japanese names and sprites
+Pusheen;API;shop.pusheen.com;https://shop.pusheen.com/products.json?limit=250;no;yes;yes (33 entries);Collection source
+Rainylune;API;rainylune.com;https://rainylune.com/products.json?limit=250;no;yes;yes (9 entries);Collection source
+Rick and Morty;API;rickandmortyapi.com;https://rickandmortyapi.com/api/character;no;yes;yes (826 entries);Collection source
+Rick and Morty;repository;afuh/rick-and-morty-api;https://github.com/afuh/rick-and-morty-api;no;yes;yes (826 entries);V5 · rickandmortyapi.com code (MongoDB database not published): 826 existing entries matched, the API still has 826
+Robohash;repository;github.com;https://github.com/e1ven/Robohash;no;yes;yes (60 entries);Collection source
+Sanrio;API;www.sanrio.com;https://www.sanrio.com/collections/plush/products.json?limit=250;no;yes;yes (405 entries);Collection source
+Sanrio;official site;sanrio.com;https://www.sanrio.com/;no;yes;yes (405 entries);Collection built from product pages
+Sanrio · Portraits;official site;www.sanrio.com;https://www.sanrio.com/pages/characters;no;yes;yes (13 entries);Collection source
+SerenityOS Emoji;repository;github.com;https://github.com/SerenityOS/serenity/tree/master/Base/res/emoji;no;yes;yes (332 entries);Collection source
+SerenityOS Emoji;repository;SerenityOS/serenity;https://github.com/SerenityOS/serenity;no;yes;yes (332 entries);V6 · Step 2 · BSD 2-clause · SerenityOS pixel-art emoji
+Sesame Street;official site;Sesame Workshop;https://sesameworkshop.org/our-work/shows/sesame-street/sesame-street-characters/;no;yes;yes (21 entries);Images loaded by JavaScript, nothing more in static HTML
+Sesame Street;official site;sesameworkshop.org;https://sesameworkshop.org/our-work/shows/sesame-street/sesame-street-characters/abby-cadabby/;no;yes;yes (21 entries);Collection source
+Shattered Pixel Dungeon;repository;github.com;https://github.com/00-Evan/shattered-pixel-dungeon;no;yes;yes (59 entries);Collection source
+Sonic;API;sonic.sega.jp;https://sonic.sega.jp/SonicChannel/assets/data/character.json;no;yes;yes (49 entries);Collection source
+Sonic;official site;Sonic Channel (SEGA);https://sonic.sega.jp/SonicChannel/character/;no;yes;yes (49 entries);
+Sonic;wiki;Sonic Wiki Zone (Fandom);https://sonic.fandom.com/;no;yes;no;Fandom anti-bot check
+Splatoon;wiki;Inkipedia (NIWA);https://splatoonwiki.org/;no;yes;no;robots.txt forbids /w/ (API): not used
+Squishable;API;www.squishable.com;https://www.squishable.com/products.json?limit=250;no;yes;yes (1270 entries);Collection source
+Star Wars;repository;akabab.github.io;https://akabab.github.io/starwars-api/api/all.json;no;yes;yes (87 entries);Collection source
+Star Wars;repository;akabab/starwars-api;https://github.com/akabab/starwars-api;no;yes;yes (87 entries);V6 · Step 2 · source already used by the Star Wars collection: entries matched, none new
+Super Mario 3D World;wiki;www.mariowiki.com;https://www.mariowiki.com/Gallery:Super_Mario_3D_World;no;yes;yes (140 entries);Collection source
+Super Mario Bros. Wonder;wiki;www.mariowiki.com;https://www.mariowiki.com/Gallery:Super_Mario_Bros._Wonder;no;yes;yes (224 entries);Collection source
+Super Mario Odyssey;wiki;www.mariowiki.com;https://www.mariowiki.com/Gallery:Super_Mario_Odyssey;no;yes;yes (277 entries);Collection source
+Super Mario Party Jamboree;wiki;www.mariowiki.com;https://www.mariowiki.com/Gallery:Super_Mario_Party_Jamboree;no;yes;yes (22 entries);Collection source
+Super Smash Bros.;API;www.smashbros.com;https://www.smashbros.com/assets_v2/data/fighter.json;no;yes;yes (84 entries);Collection source
+Superheroes;repository;akabab.github.io;https://akabab.github.io/superhero-api/api/all.json;no;yes;yes (558 entries);Collection source
+Superheroes;repository;akabab/superhero-api;https://github.com/akabab/superhero-api;no;yes;yes (558 entries);V5 · Same source as the V1 Superheroes collection: all entries matched by URL, none new
+Superpowers · CC0 packs;repository;github.com;https://github.com/sparklinlabs/superpowers-asset-packs;no;yes;yes (83 entries);Collection source
+SuperTux;repository;github.com;https://github.com/SuperTux/supertux;no;yes;yes (56 entries);Collection source
+TV series · TVmaze;official site;www.tvmaze.com;https://www.tvmaze.com/characters/1377684/wild-kratts-aviva-corcovado;no;yes;yes (1172 entries);Collection source
+Temtem;API;temtem-api.mael.tech;https://temtem-api.mael.tech/api/temtems;no;yes;yes (165 entries);Collection source
+TFT · Little Legends;API;raw.communitydragon.org;https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/companions.json;no;yes;yes (514 entries);Collection source
+TFT · Little Legends;repository;CommunityDragon/CDTB;https://github.com/CommunityDragon/CDTB;no;yes;yes (514 entries);V6 · Step 2 · raw.communitydragon.org tool: companions.json (level 1 TFT Little Legends + chibis), icons on raw.communitydragon.org · Riot Games license
+Tintin;official site;www.tintin.com;https://www.tintin.com/fr/characters;no;yes;yes (98 entries);Collection source
+Tokidoki;API;www.tokidoki.it;https://www.tokidoki.it/collections/plush/products.json?limit=250;no;yes;yes (23 entries);Collection source
+Tossface;repository;github.com;https://github.com/toss/tossface;no;yes;yes (395 entries);Collection source
+All franchises;wiki;Wikipedia (REST API);https://en.wikipedia.org/api/rest_v1/;no;yes;no;robots.txt: Disallow /api/: not used
+All franchises;wiki;Fandom wikis;https://www.fandom.com/;no;yes;yes (old static.wikia links already present);No new collection: Cloudflare anti-bot check
+Tuxemon;repository;github.com;https://github.com/Tuxemon/Tuxemon;no;yes;yes (412 entries);Collection source
+Twemoji;repository;github.com;https://github.com/jdecked/twemoji;no;yes;yes (402 entries);Collection source
+Valorant;API;valorant-api.com;https://valorant-api.com/v1/agents?isPlayableCharacter=true;no;yes;yes (30 entries);Collection source
+Valorant · Buddies;API;valorant-api.com;https://valorant-api.com/v1/buddies;no;yes;yes (929 entries);Collection source
+Warframe;API;api.warframestat.us;https://api.warframestat.us/warframes;no;yes;yes (163 entries);Collection source
+Warframe;repository;WFCD/warframe-items;https://github.com/WFCD/warframe-items;no;yes;yes (163 entries);V5 · Warframes, companions (Pets type) and sentinels, cdn.warframestat.us images · partial clone of the JSON files (6.9 GB repository)
+Warmies;API;www.warmies.com;https://www.warmies.com/products.json?limit=250;no;yes;yes (413 entries);Collection source
+Wesnoth;repository;github.com;https://github.com/wesnoth/wesnoth;no;yes;yes (286 entries);Collection source
+Yo-kai Watch;repository;jimmyhillis/yokai-watch;https://github.com/jimmyhillis/yokai-watch;no;yes;yes (440 entries);Yo-kai Watch 2 numbers with Yokai Codex illustrations
+Yo-kai Watch;official site;yokaicodex.com;https://yokaicodex.com/yokai/pandle#yokai-watch-2;no;yes;yes (440 entries);Collection source
+Yu-Gi-Oh!;API;db.ygoprodeck.com;https://db.ygoprodeck.com/api/v7/cardinfo.php;no;yes;yes (9611 entries);Collection source
+Yuru-chara · Archives;official site;www.yurugp.jp;https://www.yurugp.jp/yvs/vote/rankings/year/2013;no;yes;yes (2808 entries);Collection source
+Yuru-chara · Japan;official site;www.yurugp.jp;https://www.yurugp.jp/yvs/vote/rankings/year/2020;no;yes;yes (1331 entries);Collection source
+Zelda;API;Zelda Fan API;https://zelda.fanapis.com/api/characters;no;no;no;"Text only; Zelda images already taken from Hyrule Compendium (V5)"
+Zelda · Breath of the Wild;API;api.hyrule-compendium.com;https://api.hyrule-compendium.com/v3/compendium/all;no;yes;yes (164 entries);Collection source
+Zelda · Tears of the Kingdom;API;api.hyrule-compendium.com;https://api.hyrule-compendium.com/v3/compendium/all?game=totk;no;yes;yes (202 entries);Collection source
+Zelda · Tears of the Kingdom, Zelda · Breath of the Wild;repository;gadhagod/Hyrule-Compendium-API;https://github.com/gadhagod/Hyrule-Compendium-API;no;yes;yes (366 entries);V5 · api.hyrule-compendium.com API (BOTW/TOTK monsters and creatures), repository images on raw.githubusercontent.com
+Zenless Zone Zero;repository;raw.githubusercontent.com;https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/avatars.json;no;yes;yes (65 entries);Collection source
+Harry Potter;API;danielschuster-muc/potter-db;https://api.potterdb.com/v1/characters;no;yes;yes (2783 entries);V7 · Harry Potter · Potter DB collection, Fandom images
+Marvel;repository;zzorba/marvelsdb-json-data;https://github.com/zzorba/marvelsdb-json-data;no;yes;yes (517 entries);V7 · Marvel Champions collection
+Star Wars;repository;Team-Zura/swu-cards-json;https://github.com/Team-Zura/swu-cards-json;no;yes;yes (696 entries);V7 · Star Wars Unlimited collection, swu-db.com images
+Marvel, DC;repository;fivethirtyeight/data (comic-characters);https://github.com/fivethirtyeight/data/tree/master/comic-characters;no;no;yes (868 entries);V7 · names only, CC BY 4.0
+Italian Brainrot;repository;balaboom123/awesome-italian-brainrot;https://github.com/balaboom123/awesome-italian-brainrot;no;yes;yes (68 entries);V7 · Italian Brainrot collection (Panini Skifidol album)
+Dungeons & Dragons;repository;5e-bits/5e-database;https://github.com/5e-bits/5e-database;no;yes;yes (322 entries);V7 · SRD monsters, dnd5eapi.co API
+Real-world mascots (clubs, Olympics, brands);API;Wikidata (SPARQL query);https://query.wikidata.org/;no;yes;yes (563 entries);V7 · “mascot” items with a Commons image, CC0 data
+Anime and characters (V9 candidates);dataset;mrzjy/AnimeMangaCharacters-247K;https://huggingface.co/datasets/mrzjy/AnimeMangaCharacters-247K;no;yes;yes (116,147 entries, V9);"CC BY 4.0 metadata of 247,034 Fandom wiki character pages; images hotlinked from static.wikia.nocookie.net; logos, shared and placeholder images, Yuri Wiki and series tagged hentai/ecchi removed"
+Anime and characters (V9 candidates);API;AniList API;https://graphql.anilist.co;no;yes;yes (95,698 entries, V9);"Commercial use authorised by AniList for Bluechou (31/12/2026); harvested by id ranges within the rate limit; adult (isAdult or Hentai) media removed; Data from AniList, AniList is a third-party service and does not endorse Mascodex"
+Anime and characters (V9 candidates);repository;Sidmaz666/character-dataset;https://github.com/Sidmaz666/character-dataset;no;yes;no;"Not used: all checked images are smaller than 200 px (quality rule); 2,264 characters, no license file"
+Anime and characters (V9 candidates);repository;HatsuSumi/anime-character-database;https://github.com/HatsuSumi/anime-character-database;no;yes (few);no;"Not used: all avatars are smaller than 200 px (quality rule); 2,394 characters, 142 with an avatar, no license file"
+Anime and characters (V9 candidates);repository;Yuyusukii/anime-characters-79k;https://github.com/Yuyusukii/anime-characters-79k;no;yes;yes (Anime collection);"Already the source of the Anime collection (79,086 MyAnimeList characters); nothing new"
+Anime and characters (V9 candidates);repository;arda-/anime-character-offline-database;https://github.com/arda-/anime-character-offline-database;no;yes;yes (Anime collection);"Already used for MyAnimeList ids and links of the Anime collection; nothing new"
+Anime and characters (V9 candidates);repository;fivethirtyeight comic characters (Kaggle copy);https://github.com/fivethirtyeight/data/tree/master/comic-characters;no;no;yes (Comics · FiveThirtyEight collection);"Already integrated from the GitHub original (CC BY 4.0); the Kaggle copy needs a login"
+Anime and characters (V9 candidates);API;Jikan API;https://api.jikan.moe/v4;no;yes;no;"Not used: same MyAnimeList characters and images as the Anime collection; the API did not answer from our server (timeouts)"
+Anime and characters (V9 candidates);API;Kitsu API;https://kitsu.io/api/edge/characters;no;yes;no;Not used: every character carries a MyAnimeList id (already in the Anime collection), no popularity order, the series needs extra calls per character
+Anime and characters (V9 candidates);dataset;mrzjy/AniGamePersonaCaps;https://huggingface.co/datasets/mrzjy/AniGamePersonaCaps;no;yes;no;"Not used: about 210 GB of Parquet files with embedded images, no metadata-only file; its anime part is covered by AnimeMangaCharacters-247K"
+Anime and characters (V9 candidates);dataset;mrzjy/AniPersonaCaps;https://huggingface.co/datasets/mrzjy/AniPersonaCaps;no;yes;no;Not used: subset of AnimeMangaCharacters-247K, images stored in the dataset (no original image URL)
+Anime and characters (V9 candidates);dataset;fadhilakbar/anime-characters-dataset;https://huggingface.co/datasets/fadhilakbar/anime-characters-dataset;no;no;no;Not used: 173,963 AniList/MyAnimeList character names without image URL
+Anime and characters (V9 candidates);dataset;muqeet-1138/anime-text-dataset;https://huggingface.co/datasets/muqeet-1138/anime-text-dataset;no;yes (AniList/Kitsu CDN);no;"Not used: its LICENSE says the dataset must not be offered commercially without permission from AniList, Kitsu and Shikimori (only 2.7% of rows are CC0); Mascodex is sponsored"
+Anime and characters (V9 candidates);dataset;sazzadsiddiquelikhon/anime-character-database-july-2025 (Kaggle);https://www.kaggle.com/datasets/sazzadsiddiquelikhon/anime-character-database-july-2025;no;yes (MyAnimeList CDN);no;"Not used: ODbL database of 202,983 MyAnimeList characters but without any series field, so adult series cannot be filtered; the characters with a series are already in the Anime collection"
+Anime and characters (V9 candidates);repository;eduardoabreu81/sd-character-finder;https://github.com/eduardoabreu81/sd-character-finder;no;no;no;Excluded: character tags from Danbooru and e621 (booru-derived, adult content)
+Anime and characters (V9 candidates);repository;kosuke1701/ZACI-20-dataset;https://github.com/kosuke1701/ZACI-20-dataset;no;no;no;Excluded: derived from Danbooru2020, face crops identified by Danbooru tags
+Anime and characters (V9 candidates);repository;DrStiggs/danbooru-character-list;https://github.com/DrStiggs/danbooru-character-list;no;no;no;Excluded: Danbooru list
+Anime and characters (V9 candidates);repository;CNLonely/anime-character-recognition;https://github.com/CNLonely/anime-character-recognition;no;no;no;Not used: recognition code (MIT), no character data
+Anime and characters (V9 candidates);repository;zepandasanv2/anicharadb;https://github.com/zepandasanv2/anicharadb;no;no;no;Not found: the repository does not exist (GitHub 404)
+Anime and characters (V9 candidates);repository;valeriodiste/VGCDB;https://github.com/valeriodiste/VGCDB;no;no;no;Not used: website code (PHP) with banners and 3D models, no character data file, no license
+Anime and characters (V9 candidates);repository;steview-d/superhero-dashboard;https://github.com/steview-d/superhero-dashboard;no;no;no;Not used: 734 superhero stats without image, already covered by the Superheroes collection
+Anime and characters (V9 candidates);repository;deepghs/animetimm;https://github.com/deepghs/animetimm;no;no;no;Excluded: tagger training toolkit (GPL-3.0) built on Danbooru tags, no character list
+Anime and characters (V9 candidates);dataset;adipanda/anime-characters-2M;https://huggingface.co/datasets/adipanda/anime-characters-2M;no;no;no;Excluded: image bank with booru tags, no license
+Anime and characters (V9 candidates);dataset;adipanda/anime-characters-500k;https://huggingface.co/datasets/adipanda/anime-characters-500k;no;no;no;Excluded: subset of anime-characters-2M (booru tags), no license
+Anime and characters (V9 candidates);dataset;animetimm/zerochan-character-w640-ws-m200-100k;https://huggingface.co/datasets/animetimm/zerochan-character-w640-ws-m200-100k;no;no (images inside tar files);no;"Not used: license ""other"" with no terms, tagged not-for-all-audiences, images only inside the files; the 1,652 character names have no series (323 not already in Mascodex)"
+Anime and characters (V9 candidates);repository;STomoya/animeface;https://github.com/STomoya/animeface;no;no;no;Not used: GAN training code, no named characters
+Anime and characters (V9 candidates);repository;ysyydsdty/animeGAN;https://github.com/ysyydsdty/animeGAN;no;no;no;Not used: GAN code, faces without names
+Anime and characters (V9 candidates);repository;bchao1/Anime-Face-Dataset;https://github.com/bchao1/Anime-Face-Dataset;no;no;no;Not used: anonymous face crops without names or series
+Anime and characters (V9 candidates);repository;learner-lu/anime-face-dataset;https://github.com/learner-lu/anime-face-dataset;no;no;no;Not used: anonymous face crops without names or series
+Anime and characters (V9 candidates);repository;ipkpjersi/anime-offline-database;https://github.com/ipkpjersi/anime-offline-database;no;no;no;"Not used for entries: anime titles only (no characters); the same anime-offline-database data is used to filter hentai and ecchi series"
+Anime and characters (V9 candidates);repository;athanasso/anime-offline-database;https://github.com/athanasso/anime-offline-database;no;no;no;Not used: another copy of anime-offline-database (ODbL), anime titles only
+Anime and characters (V9 candidates);repository;meesvandongen/anime-dataset;https://github.com/meesvandongen/anime-dataset;no;no;no;Not used: anime, genres and studios only, no characters
+Anime and characters (V9 candidates);website;animecharactersdatabase.com;https://www.animecharactersdatabase.com/;no;yes;no;"Not used: the API answered 503 and the site states that bots evade its limits; no bulk access"
+Anime and characters (V9 candidates);repository;cyanheads/anime-mcp-server;https://github.com/cyanheads/anime-mcp-server;no;no;no;Not used: MCP server code (Apache-2.0) querying AniList/Jikan, no data of its own
+Anime and characters (V9 candidates);repository;AnimeDex (TechShreyash/AnimeDex);https://github.com/TechShreyash/AnimeDex;no;no;no;Excluded: anime streaming site front-end (unlicensed streaming), no character data
+Anime and characters (V9 candidates);API;Wikidata fictional characters;https://query.wikidata.org/;no;yes;yes (222 entries, V9);"Items that are instances of fictional character (Q95074) or a subclass, with an image (P18) and an English label; CC0 data, Wikimedia Commons images"
+Anime and characters (V9 candidates);API;Wikidata mascots;https://query.wikidata.org/;no;yes;yes (120 entries, V9);"Instances of mascot character (Q386208) and subclasses, plus items used as mascot (P822); items without image are not imported"

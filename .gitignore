@@ -1,0 +1,24 @@
+# secrets: never commit
+.env
+*.env
+*.key
+*.pem
+*token*
+*apikey*
+*password*
+*secret*
+parameters.php
+settings.inc.php
+app/config/parameters.*
+# databases and heavy backups
+*.sql
+*.sql.gz
+*.dump
+*.zip
+*.tar
+*.tar.gz
+.claude/
+# Worker build output
+mcp-server/public/
+node_modules/
+.wrangler/

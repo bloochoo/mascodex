@@ -1,0 +1,53 @@
+name = "mascodex-api"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+# Suggestions are forwarded to this endpoint with the SUGGEST_KEY secret (wrangler secret put SUGGEST_KEY)
+[vars]
+SUGGEST_ENDPOINT = "https://example.com/your_suggest_endpoint.php"
+# Optional extra access keys: JSON object key -> label
+# MASCODEX_KEYS = '{"MYKEY": "my label"}'
+# Paid API (accounts, personal keys, credits): "off" keeps the API open; secrets SESSION_SECRET and MOLLIE_API_KEY
+PAID_MODE = "off"
+# MAIL_ENDPOINT = "https://example.com/your_login_mail_endpoint.php"
+
+# D1 database for accounts, hashed keys, credits and usage (schema: schema_d1.sql)
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "mascodex-accounts"
+# database_id = "<your D1 database id>"
+
+# Optional KV namespace for extra keys ("key:<KEY>" -> label) and daily usage counts ("usage:<date>:<KEY>")
+# [[kv_namespaces]]
+# binding = "MASCODEX_KV"
+# id = "<your KV namespace id>"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+run_worker_first = ["/api/*", "/api", "/v1", "/v1/*", "/mcp", "/mcp/*", "/e/*", "/c/*", "/t/*", "/go", "/search", "/collections", "/pricing", "/account", "/account/*", "/data/*", "!/data/gal/*", "!/data/back/*"]
+
+# Fair limits per IP (Workers Rate Limiting, free plan). Without these bindings the Worker falls back to a per-isolate counter.
+# Optional Turnstile check for IPs over the page limit: TURNSTILE_SITEKEY in [vars] + secret TURNSTILE_SECRET.
+[[ratelimits]]
+name = "RL_HTML"
+namespace_id = "1001"
+simple = { limit = 5, period = 60 }
+
+[[ratelimits]]
+name = "RL_PASS"
+namespace_id = "1002"
+simple = { limit = 60, period = 60 }
+
+[[ratelimits]]
+name = "RL_API"
+namespace_id = "1003"
+simple = { limit = 120, period = 60 }
+
+[[ratelimits]]
+name = "RL_KEY"
+namespace_id = "1004"
+simple = { limit = 600, period = 60 }

@@ -1,0 +1,398 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mascodex-api.shy-truth-5cb7.workers.dev/v1/schema",
+  "title": "Mascodex card",
+  "description": "Standard Mascodex card (schema_version mascodex-entry/2, 2 January 2027). The same object, fields in the same order, is used by the entry page /e/{id}, the REST API (/v1) and the MCP server (/mcp). Search results are a compact subset with the same field names (see search_item). Added on 2 January 2027 (additive, the schema_version stays mascodex-entry/2): available_for_purchase on every card, optional purchase and mascot_product.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "legacy_id",
+    "name",
+    "names",
+    "collection",
+    "series",
+    "type",
+    "flags",
+    "image",
+    "source",
+    "description",
+    "added_in",
+    "url",
+    "json_url",
+    "extra",
+    "collection_slug",
+    "languages",
+    "available_for_purchase"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^MASCODEX_[0-9]{7}$",
+      "description": "Public Mascodex id, MASCODEX_ + 7 digits, given once in order of addition and never changed or reused (a removed entry keeps its number retired)."
+    },
+    "legacy_id": {
+      "type": "string",
+      "pattern": "^mx_[0-9a-f]{12}(-[0-9]+)?$",
+      "description": "Former id (mascodex-entry/1): hash of collection, name, series and source page. Still accepted everywhere: /e/mx_... answers 301 to /e/MASCODEX_..., the API and the MCP resolve it."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Title of the card (English when available)."
+    },
+    "names": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Name per language (BCP 47 code -> name)."
+    },
+    "collection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slug",
+        "name"
+      ],
+      "properties": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]{1,80}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "series": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Series, franchise, set or description line from the source."
+    },
+    "type": {
+      "enum": [
+        "mascot",
+        "anime",
+        "cartoon",
+        "comic",
+        "game",
+        "card",
+        "toy",
+        "other"
+      ],
+      "description": "One type per collection."
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "self_hosted",
+          "upscaled",
+          "photo",
+          "image_unreliable"
+        ]
+      },
+      "description": "image_unreliable: the image host is known to fail in browsers (invalid https certificate, plain http, hotlink or bot block)."
+    },
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "format",
+        "width",
+        "height",
+        "self_hosted"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https?://\\S+$"
+        },
+        "format": {
+          "enum": [
+            "PNG",
+            "JPEG",
+            "GIF",
+            "WEBP",
+            "SVG",
+            "AVIF",
+            "BMP",
+            "TIFF",
+            "ICO",
+            null
+          ],
+          "description": "Image format, from the file extension or the format= parameter of the URL, else from the Content-Type read at build time; null when unknown."
+        },
+        "width": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 200
+        },
+        "height": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 200
+        },
+        "self_hosted": {
+          "type": "boolean",
+          "description": "true when the file is served by Mascodex (for example upscaled Funko Pop! images)."
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "license",
+        "attribution"
+      ],
+      "properties": {
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300,
+      "description": "Short plain-text description: the source's own text when the source gives one, else a factual line built from the fields (name, collection, series)."
+    },
+    "added_in": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Catalogue version that added the entry (V1, V2... V10)."
+    },
+    "url": {
+      "type": "string",
+      "description": "Canonical page of the card: https://mascodex-api.shy-truth-5cb7.workers.dev/e/{name-collection}-{id} (readable ASCII part of at most 60 characters, then the id; any other form redirects here)"
+    },
+    "json_url": {
+      "type": "string",
+      "description": "This card as JSON: https://mascodex-api.shy-truth-5cb7.workers.dev/v1/entries/{id}"
+    },
+    "extra": {
+      "type": "object",
+      "description": "Source-specific fields (family, mal_id, myanimelist, repositories...). Optional content, never required by clients."
+    },
+    "collection_slug": {
+      "type": "string",
+      "deprecated": true,
+      "description": "Deprecated (mascodex-entry/1 name), same as collection.slug. Kept for one version."
+    },
+    "languages": {
+      "type": "array",
+      "deprecated": true,
+      "items": {
+        "type": "string"
+      },
+      "description": "Deprecated (mascodex-entry/1 name), the keys of names. Kept for one version."
+    },
+    "available_for_purchase": {
+      "enum": [
+        0,
+        1
+      ],
+      "description": "1 when the card is sold as a real mascot costume by at least one Mascodex sponsor shop (then purchase lists the shops), else 0."
+    },
+    "purchase": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Optional, only when available_for_purchase is 1: the shops that sell this costume (first = main shop).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "shop",
+          "shop_domain",
+          "product_id",
+          "label",
+          "product_url",
+          "urls",
+          "price",
+          "currency",
+          "updated"
+        ],
+        "properties": {
+          "shop": {
+            "type": "string"
+          },
+          "shop_domain": {
+            "type": "string"
+          },
+          "product_id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "label": {
+            "type": "string"
+          },
+          "product_url": {
+            "type": "string",
+            "pattern": "^https://\\S+$",
+            "description": "Product page, default language (stable form /<lang>/<product_id>-<words>.html, redirected by the shop)."
+          },
+          "urls": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            },
+            "description": "Product page per shop language."
+          },
+          "price": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Displayed starting price incl. VAT (shop default country), null when unknown."
+          },
+          "currency": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "updated": {
+            "type": "integer",
+            "description": "Unix time of the last update from the shop."
+          }
+        }
+      }
+    },
+    "mascot_product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shop",
+        "shop_domain",
+        "product_id",
+        "label",
+        "url",
+        "urls",
+        "price"
+      ],
+      "description": "Optional, kept for compatibility: the first entry of purchase in the former shape. Present exactly when purchase is present.",
+      "properties": {
+        "shop": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Shop name, e.g. SPOTSOUND.FR"
+        },
+        "shop_domain": {
+          "type": "string",
+          "description": "Shop domain, e.g. spotsound.fr"
+        },
+        "product_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Product id in the shop"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Short product label in English, e.g. Blastoise mascot costume"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://\\S+$",
+          "description": "Product page in English (or the shop's only language). Stable form /<lang>/<product_id>-<words>.html, redirected by the shop to its current canonical URL."
+        },
+        "urls": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Product page per shop language (BCP 47 primary code -> URL), same stable form."
+        },
+        "price": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "amount",
+            "currency",
+            "vat_included",
+            "country"
+          ],
+          "description": "Starting price displayed by the shop at build time (VAT included, shop's default country), or null when unknown. Options such as size can change the final price.",
+          "properties": {
+            "amount": {
+              "type": "number"
+            },
+            "currency": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            },
+            "vat_included": {
+              "type": "boolean"
+            },
+            "country": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "search_item": {
+      "description": "Compact card in search results (same field names as the full card).",
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "collection",
+        "type",
+        "image",
+        "url",
+        "json_url"
+      ],
+      "properties": {
+        "id": {},
+        "name": {},
+        "collection": {},
+        "type": {},
+        "image": {
+          "type": "object",
+          "required": [
+            "url",
+            "format"
+          ]
+        },
+        "url": {},
+        "json_url": {}
+      }
+    }
+  }
+}

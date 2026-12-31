@@ -1,0 +1,12 @@
+source_name;url;announced_volume;content;format;license_or_rights;import_status;notes
+Synthetic Funko Pop 256x256;https://huggingface.co/datasets/irotem98/synthetic_funko_pop_256x256;31400;Synthetic Funko Pop images;Parquet;Apache-2.0 dataset metadata;Indexed;Large archive (about 6.1 GB), not copied into Mascodex assets
+Pops 30K;https://huggingface.co/datasets/AmitIsraeli/pops_30k;30000;Generated images with descriptions;Parquet;License not declared in dataset card;Indexed;Large archive, rights/license must be checked before mirroring images
+Collectiblz Funko checklist;https://collectiblz.com/checklists/funko-pop;29000+;Commercialized Funko catalogue;Gallery;Images and character rights retained by respective owners;Indexed;External catalogue link only
+Funko Pop Data;https://github.com/kennymkchan/funko-pop-data;23000+;Names franchises and image URLs;JSON CSV;Repository availability not verified;Indexed;External data link only; verify repository before automated import
+Vendor Tools Funko database;https://vendortools.net/database/funko-pop;21018;Photos references and barcodes;API;Commercial service terms apply;Indexed;External API link only
+Breakninja Funko checklist;https://www.breakninja.com/funkochecklist/Funko-Pop-Vinyl-Figurine-Database-Pick-By-Character-Or-Category.php;15431;Figures by character and category;Gallery;Images and character rights retained by respective owners;Indexed;External catalogue link only
+HobbyQuantHQ Funko market;https://hobbyquanthq.com/funko-market;15000+;Catalogue and metadata;API;Commercial service terms apply;Indexed;External API link only
+Kaggle Funko Pop Dataset;https://www.kaggle.com/datasets/victorsoeiro/funko-pop-dataset;;Funko catalogue data;Dataset;Dataset licence to verify;Indexed;External dataset link only
+Popvinyls checklists;https://popvinyls.com/popvinyls-com-funko-pop-checklists/;;Photos grouped by collection;Gallery;Images and character rights retained by respective owners;Indexed;External catalogue link only
+Funko Scanner;https://github.com/NorbertKlockiewicz/funko-scanner;;Recognition and download pipeline;GitHub;MIT for code;Indexed;Tooling repository, not a product catalogue
+Funko Pop Catalog (annsonn);https://github.com/annsonn/funko-pop-catalog;1517;Funko catalogue records and images;JSON and images;Repository terms / character rights retained by Funko;Imported;Existing Mascodex collection with self-hosted derivatives

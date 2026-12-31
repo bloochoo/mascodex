@@ -1,0 +1,554 @@
+﻿Collection;Total;Added_V4;Embedded_thumbnails_removed_V6;Entries_matched_to_licenses;Source;Example_image;Added_V5;Added_V6;Added_V7;Added_V9
+Pokémon;1025;0;1025;1025;https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon.csv;https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png;0;0;0;0
+Pokémon forms;337;0;322;337;https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon.csv;https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10001.png;0;15;0;0
+Digimon;1488;0;1488;0;https://raw.githubusercontent.com/guitaripod/digidex/master/data/index.json;https://digi-api.com/images/digimon/w/Agumon.png;0;0;0;0
+Yuru-chara · Japan;1331;0;1007;0;https://www.yurugp.jp/yvs/vote/rankings/year/2020;https://www.yurugp.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MzIyMCwicHVyIjoiYmxvYl9pZCJ9fQ==--ce88af433fe6ae21982dcd8a3c38339ecf4e13b7/00000368_image3.jpg;0;0;0;0
+Dofus;2442;0;24;0;https://api.dofusdb.fr/monsters?$limit=50;https://api.dofusdb.fr/img/monsters/1.png;0;0;0;0
+Sanrio;405;0;24;405;https://www.sanrio.com/collections/plush/products.json?limit=250;https://cdn.shopify.com/s/files/1/0416/8083/0620/files/imgi_68_original_9b52d8cb-4ecc-46ae-ad6a-de898869f443.jpg?v=1760657924;0;0;0;0
+Pusheen;33;0;24;0;https://shop.pusheen.com/products.json?limit=250;https://cdn.shopify.com/s/files/1/0057/8182/products/Rainbow_Pusheen_Plush_Styled_005_web.jpg?v=1695767512;0;0;0;0
+Bellzi;182;0;24;0;https://bellzi.com/products.json?limit=250;https://cdn.shopify.com/s/files/1/0029/2801/7443/files/Photo_Donki_S_LQF.jpg?v=1792550579;0;0;0;0
+Rainylune;9;0;9;0;https://rainylune.com/products.json?limit=250;https://cdn.shopify.com/s/files/1/0339/7061/8505/files/PinkandWhitePlayfulFashionSaleInstagramPost.png?v=1782499612;0;0;0;0
+Gloomy Bear;26;0;24;26;https://gloomybearstore.com/products.json?limit=250;https://cdn.shopify.com/s/files/1/0527/1823/9909/files/8DD7012B-5E21-4C1F-BF0E-98702192ECF7.jpg?v=1793327260;0;0;0;0
+Squishable;1270;0;24;0;https://www.squishable.com/products.json?limit=250;https://cdn.shopify.com/s/files/1/0740/1377/0011/files/picnicbaby_shrimp_sushi_201.jpg?v=1719599439;0;0;0;0
+Aurora;2106;0;24;0;https://auroragift.com/products.json?limit=250;https://cdn.shopify.com/s/files/1/1229/8970/files/34416.jpg?v=1767808780;0;0;0;0
+Warmies;413;0;24;0;https://www.warmies.com/products.json?limit=250;https://cdn.shopify.com/s/files/1/0284/0680/8664/files/CP-EMILY-1-EMILY-IN-PARIS-MACARON-1.jpg?v=1794837591;0;0;0;0
+LINE FRIENDS and BT21;335;0;24;0;https://store.linefriends.com/products.json?limit=250;https://cdn.shopify.com/s/files/1/0231/6137/2752/files/01-2026-11-04T102256.487.jpg?v=1793816591;0;0;0;0
+Palm Pals;636;0;24;636;https://palmpals.com/products.json?limit=250;https://cdn.shopify.com/s/files/1/0565/7578/7180/files/42005.jpg?v=1792256847;0;0;0;0
+GUND;145;0;24;0;https://gund.com/products.json?limit=250;https://cdn.shopify.com/s/files/1/2012/3849/files/x9k9ezfjhbsvf4sku0rb.jpg?v=1760975820;0;0;0;0
+Tokidoki;23;0;23;0;https://www.tokidoki.it/collections/plush/products.json?limit=250;https://cdn.shopify.com/s/files/1/2429/5791/files/tokidoki-hello-kitty-xmas-2026-snowfall-8-inch-plush-01.jpg?v=1793316295;0;0;0;0
+Digimon · Cards;3385;0;24;0;https://digimoncard.io/api-public/search.php?type=Digimon;https://world.digimoncard.com/images/cardlist/card/EX9-055.png;0;0;0;0
+Super Smash Bros.;84;0;24;0;https://www.smashbros.com/assets_v2/data/fighter.json;https://www.smashbros.com/assets_v2/img/fighter/mario/main.png;0;0;0;0
+Nexomon;381;0;24;0;https://github.com/Owen-Splat/Nexomon-Extinction-Database;https://raw.githubusercontent.com/Owen-Splat/Nexomon-Extinction-Database/master/Resources/acegon.png;0;0;0;0
+Wesnoth;286;0;24;0;https://github.com/wesnoth/wesnoth;https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/portraits/drakes/blademaster.webp;0;0;0;0
+Tuxemon;412;0;24;0;https://github.com/Tuxemon/Tuxemon;https://raw.githubusercontent.com/Tuxemon/Tuxemon/development/mods/tuxemon/gfx/sprites/battle/aardart-sheet.png;0;0;0;0
+Genshin Impact;122;0;24;122;https://github.com/genshindev/api;https://raw.githubusercontent.com/genshindev/api/HEAD/assets/images/characters/albedo/portrait;34;0;0;0
+FF XIV · Minions;588;0;24;0;https://ffxivcollect.com/api/minions;https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F068000%2F068963_hr1.tex;3;0;0;0
+FF XIV · Mounts;356;0;24;0;https://ffxivcollect.com/api/mounts;https://v2.xivapi.com/api/asset?format=webp&path=ui%2Ficon%2F068000%2F068359_hr1.tex;0;0;0;0
+FF XIV · Triple Triad;475;0;24;0;https://ffxivcollect.com/api/triad/cards;https://ffxivcollect.com/images/cards/large/475.png;0;0;0;0
+Guild Wars 2 · Miniatures;993;0;24;0;https://api.guildwars2.com/v2/minis?ids=all&lang=fr;https://render.guildwars2.com/file/795ED1B945A29EC3E3066797DF57FFB25ABAA631/340551.png;0;0;0;0
+Guild Wars 2 · Pets;66;0;24;0;https://api.guildwars2.com/v2/pets?ids=all&lang=fr;https://render.guildwars2.com/file/EF1CBC60372CC60E420AD479A3504D90207A9A3F/52535.png;0;0;0;0
+Guild Wars 2 · Mounts;489;0;24;0;https://api.guildwars2.com/v2/mounts/skins?ids=all&lang=fr;https://render.guildwars2.com/file/2F4AAA52F573C5425BFCD7525FB70C9E6DCAD791/1766903.png;0;0;0;0
+Animal Crossing · Wildlife;200;0;24;0;https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Fish.json;https://acnhcdn.com/latest/BookFishIcon/FishNaporeonfishCropped.png;0;0;0;0
+Sonic;49;0;24;49;https://sonic.sega.jp/SonicChannel/assets/data/character.json;https://sonic.sega.jp/SonicChannel/assets/images/common/character/icon/sonic.webp;0;0;0;0
+Clash Royale;87;0;24;0;https://royaleapi.github.io/cr-api-data/json/cards.json;https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master/cards-150/knight.png;0;0;0;0
+OpenMoji;161;0;24;0;https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/data/openmoji.json;https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F435.png;0;0;0;0
+Open5e;12;0;12;0;https://api.open5e.com/v1/monsters/?limit=4000;https://api.open5e.com/static/img/object_illustrations/open5e-illustrations/monsters/aboleth.png;0;0;0;0
+Valorant;30;0;24;0;https://valorant-api.com/v1/agents?isPlayableCharacter=true;https://media.valorant-api.com/agents/e370fa57-4757-3604-3648-499e1f642d3f/fullportrait.png;0;0;0;0
+Valorant · Buddies;929;0;24;0;https://valorant-api.com/v1/buddies;https://media.valorant-api.com/buddies/f2f07eae-4518-15eb-546b-018961e0dd60/displayicon.png;0;0;0;0
+Warframe;163;0;24;0;https://api.warframestat.us/warframes;https://cdn.warframestat.us/img/Ash.png;24;0;0;0
+Counter-Strike 2;63;0;24;0;https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/agents.json;https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIa-2lmxU-LR0dnuNm6E8Vl45Iv181z1fgn8oYby8iRe_OGnZ6psLM-FD3WWlKAhtLhqHXDilxgm4z7dztesJH2SbgApCMchFrQNsRSxw4XhYeK0swbYlcsbmucxTysR;0;0;0;0
+Blue Archive;286;0;24;0;https://schaledb.com/data/en/students.json;https://schaledb.com/images/student/portrait/10000.webp;0;0;0;0
+Arknights;339;0;24;0;https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData_YoStar/main/en_US/gamedata/excel/character_table.json;https://raw.githubusercontent.com/Aceship/Arknight-Images/main/characters/char_285_medic2_1.png;0;0;0;0
+FF Brave Exvius;1194;0;24;0;https://raw.githubusercontent.com/aEnigmatic/ffbe/master/units.json;https://raw.githubusercontent.com/lyrgard/ffbeEquip/master/static/img/units/unit_icon_100000106.png;0;0;0;0
+Super Mario Bros. Wonder;224;0;24;0;https://www.mariowiki.com/Gallery:Super_Mario_Bros._Wonder;https://mario.wiki.gallery/images/0/01/SMBW_Cast_Artwork.png;0;0;0;0
+Mario Kart 8 Deluxe;92;0;24;0;https://www.mariowiki.com/Gallery:Mario_Kart_8_Deluxe;https://mario.wiki.gallery/images/6/69/MK8_Deluxe_Art_-_Mario.png;0;0;0;0
+Super Mario 3D World;140;0;24;0;https://www.mariowiki.com/Gallery:Super_Mario_3D_World;https://mario.wiki.gallery/images/2/23/Main_Crew_Artwork_-_Super_Mario_3D_World.png;0;0;0;0
+Super Mario Odyssey;277;0;24;0;https://www.mariowiki.com/Gallery:Super_Mario_Odyssey;https://mario.wiki.gallery/images/9/9e/SMO_Frog_Capture.png;0;0;0;0
+Mario Kart World;24;0;24;0;https://www.mariowiki.com/Gallery:Mario_Kart_World;https://mario.wiki.gallery/images/3/3e/MK_World_map_Mario.png;0;0;0;0
+Super Mario Party Jamboree;22;0;22;0;https://www.mariowiki.com/Gallery:Super_Mario_Party_Jamboree;https://mario.wiki.gallery/images/0/07/Head_Mario_-_Mario_Party_Superstars.png;0;0;0;0
+Minecraft;129;0;24;129;https://minecraft.wiki/w/Mob;https://minecraft.wiki/images/Chicken_face.png?a6dad;65;0;0;0
+Disney Lorcana;2710;0;24;2710;https://lorcanajson.org/files/current/en/allCards.json;https://api.lorcana.ravensburger.com/images/en/set1/1_ea50bda8825b4ccdf7e71c7052ee9688f92e75ab.jpg;0;0;0;0
+One Piece · Cards;3312;0;24;3312;https://optcgapi.com/api/allSetCards/;https://optcgapi.com/media/static/Card_Images/OP01-077.jpg;0;0;0;0
+Hearthstone;5677;0;24;0;https://api.hearthstonejson.com/v1/latest/frFR/cards.collectible.json;https://static.firestoneapp.com/cards/frFR/512/AT_003.png;0;0;0;0
+Pokémon · Cards;23145;0;49;23145;https://github.com/PokemonTCG/pokemon-tcg-data/tree/master/cards/en;https://images.pokemontcg.io/base1/1_hires.png;0;5602;0;0
+Magic · Creatures;20195;0;24;0;https://api.scryfall.com/bulk-data/oracle-cards;https://cards.scryfall.io/art_crop/front/a/4/a471b306-4941-4e46-a0cb-d92895c16f8a.jpg?1783907750;16;0;0;0
+Animal Crossing;477;0;24;0;https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Villagers.json;https://acnhcdn.com/latest/NpcBromide/NpcNmlBrd09.png;0;0;0;0
+Temtem;165;0;24;0;https://temtem-api.mael.tech/api/temtems;https://temtem.wiki.gg/images/thumb/8/88/Mimit.png/55px-Mimit.png;0;0;0;0
+Palworld;288;0;24;0;https://palworld.gg/pals;https://palworld.gg/images/full_palicon/T_DomeArmorDragon_icon_normal.png;0;0;0;0
+Dragon Ball;58;0;24;0;https://dragonball-api.com/api/characters?limit=100;https://dragonball-api.com/characters/goku_normal.webp;0;0;0;0
+Dragon Ball transformations;42;0;24;0;https://dragonball-api.com/api/transformations?limit=100;https://dragonball-api.com/transformaciones/goku_ssj.webp;0;0;0;0
+Star Wars;87;0;0;0;https://akabab.github.io/starwars-api/api/all.json;https://vignette.wikia.nocookie.net/starwars/images/2/20/LukeTLJ.jpg;0;0;0;0
+Superheroes;558;0;24;267;https://akabab.github.io/superhero-api/api/all.json;https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/1-a-bomb.jpg;0;0;0;0
+My Little Pony;50;0;0;0;https://ponyapi.net/v1/character/all;https://vignette.wikia.nocookie.net/mlp/images/b/bc/Princess_Twilight_Sparkle_ID_S4E26.png/revision/latest?cb=20160207045127;0;0;0;0
+Brawl Stars;109;0;24;0;https://api.brawlapi.com/v1/brawlers;https://cdn.brawlify.com/brawlers/borderless/16000110.png;0;0;0;0
+Naruto;1341;0;0;1341;https://dattebayo-api.onrender.com/characters?limit=2000;https://static.wikia.nocookie.net/naruto/images/d/d6/Naruto_Part_I.png;0;0;0;0
+Disney;9624;0;0;9624;https://api.disneyapi.dev/character?pageSize=10000;https://static.wikia.nocookie.net/disney/images/6/67/HATS_Achilles.png;0;0;0;0
+Rick and Morty;826;0;24;0;https://rickandmortyapi.com/api/character;https://rickandmortyapi.com/api/character/avatar/1.jpeg;0;0;0;0
+Fortnite;3048;0;24;3048;https://fortnite-api.com/v2/cosmetics/br;https://fortnite-api.com/images/cosmetics/br/character_abstractmirror_rogue/featured.png;0;0;0;0
+League of Legends;172;0;24;0;https://ddragon.leagueoflegends.com/cdn/15.24.1/data/en_US/championFull.json;https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Aatrox_0.jpg;0;0;0;0
+LoL skins;1865;0;24;0;https://ddragon.leagueoflegends.com/cdn/15.24.1/data/en_US/championFull.json;https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Aatrox_1.jpg;0;0;0;0
+Dota 2;128;0;24;0;https://api.opendota.com/api/heroStats;https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png;0;0;0;0
+Honkai Star Rail;101;0;24;101;https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/index_new/en/characters.json;https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1001.png;0;0;0;0
+Amiibo;932;0;24;0;https://raw.githubusercontent.com/N3evin/AmiiboAPI/master/database/amiibo.json;https://raw.githubusercontent.com/N3evin/AmiiboAPI/master/images/icon_04380001-03000502.png;0;0;0;0
+Yu-Gi-Oh!;9611;0;12;9611;https://db.ygoprodeck.com/api/v7/cardinfo.php;https://images.ygoprodeck.com/images/cards_cropped/86988864.jpg;0;0;0;0
+Anime;74107;0;48;10102;https://raw.githubusercontent.com/Yuyusukii/anime-characters-79k/main/personagens79086.json;https://cdn.myanimelist.net/images/characters/13/519083.jpg?s=b280b410b588ebcd3fd30ac6fad02978;0;0;0;0
+Anime supplement;543;0;0;15;https://raw.githubusercontent.com/arda-/anime-character-offline-database/prod/latest/characters.min.json;https://cdn.myanimelist.net/images/characters/10/85962.jpg;0;0;0;0
+Neopets;4024;0;0;4024;https://www.neocolours.me.uk/viewpet.php?colour=all&species=acara&pose=happy+male;https://pets.neopets.com/cp/8lzcv5jz/1/5.png;0;0;0;0
+Asterix;216;0;216;216;https://asterix.com/wp-json/wp/v2/personnages?per_page=100&page=1&_embed;https://asterix.com/wp-content/uploads/2026/02/Centurion-Nouvelopus.jpg;0;0;0;0
+Tintin;98;0;98;0;https://www.tintin.com/fr/characters;https://cdn001.tintin.com/public/tintin/img/characters/dupond-et-dupont/dupond-et-dupont@2x.png;0;0;0;0
+Mr. Men Little Miss;95;0;95;0;https://mrmen.com/pages/characters;https://mrmen.com/cdn/shop/t/37/assets/svg--character--mr-fib.svg?v=39313090328145035901720187545;0;0;0;0
+The Simpsons;1182;0;1182;1182;https://thesimpsonsapi.com/api/characters;https://cdn.thesimpsonsapi.com/500/character/1.webp;0;0;0;0
+Bob’s Burgers;598;0;400;0;https://bobsburgers-api.herokuapp.com/characters/;https://bobsburgers-api.herokuapp.com/images/characters/1.jpg;0;0;0;0
+Miraculous;23;0;21;23;https://miraculous.com/characters/ladybug/;https://miraculous.com/wp-content/uploads/2024/03/Ladybug.webp;0;2;0;0
+Peanuts;12;0;12;12;https://www.peanuts.com/about/charlie-brown;https://static.wixstatic.com/media/449abe_5bcdc480851443d6b592c87fa3552f4e~mv2.jpg;0;0;0;0
+Peppa Pig;18;0;18;0;https://www.peppapig.com/en-us/characters;https://assets-us-01.kc-usercontent.com/500e0a65-283d-00ef-33b2-7f1f20488fe2/442b7436-d438-4d8f-8b40-03e07f0db72d/peppa_pig.webp;0;0;0;0
+Hanyu · World Character Summit;541;0;541;0;https://gotouchi-chara.jp/hanyu2026/chara.html;https://gotouchi-chara.jp/hanyu2026/images/chara/%E6%9D%BE%E6%88%B8%E3%81%95%E3%82%93.png;0;0;0;0
+Bluey;107;0;107;107;https://www.bluey.tv/characters/;https://www.bluey.tv/wp-content/uploads/2025/07/Agatha-Thumbnail.png;0;0;0;0
+Yuru-chara · Archives;2808;2172;12;0;https://www.yurugp.jp/yvs/vote/rankings/year/2013;https://www.yurugp.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTYsInB1ciI6ImJsb2JfaWQifX0=--4cf9816f0cdf46e8a401f623c130862695661923/00000001_image3.jpg;0;0;0;0
+Fate · Servants;423;0;12;0;https://api.atlasacademy.io/export/NA/basic_servant.json;https://static.atlasacademy.io/NA/Faces/f_8001000.png;0;0;0;0
+Hearthstone · Battlegrounds;2748;0;12;0;https://api.hearthstonejson.com/v1/latest/enUS/cards.json;https://static.firestoneapp.com/cards/enUS/512/BG19_010.png;0;0;0;0
+Barbapapa;10;10;10;10;https://www.barbapapa.com/barbapapa-est-le-papa-de-la-famille-fr/;https://www.barbapapa.com/wp-content/themes/barbapapa-from-twentytwelve/images/characters_anim/anim_02barbapapa.gif;0;0;0;0
+Sesame Street;21;21;21;21;https://sesameworkshop.org/our-work/shows/sesame-street/sesame-street-characters/abby-cadabby/;https://sesameworkshop.org/wp-content/uploads/2023/03/Abby-1-667x500.png;0;0;0;0
+The Smurfs;29;29;29;29;https://www.smurf.com/en;https://www.smurf.com/characters-smurfs/37/image-thumb__37__characters/papa-hover-en-min.c695d53b.png;0;0;0;0
+The Muppets;21;21;21;0;https://muppets.disney.com/characters;https://lumiere-a.akamaihd.net/v1/images/m70_profile_image_updates_-_kermit_be2c0449.jpeg?region=0%2C0%2C4000%2C4000;0;0;0;0
+PAW Patrol;9;9;9;0;https://www.pawpatrol.com/characters;https://images.ctfassets.net/47xts72n4555/3Doqot7AwicNwPpPhTm0Na/f2020a7eff582f75471575e1f518e357/characters-rex_1.png;0;0;0;0
+Sanrio · Portraits;13;13;1;13;https://www.sanrio.com/pages/characters;https://cdn.shopify.com/s/files/1/0416/8083/0620/files/Navigation_ICON_11062020_Aggretsuko.svg?v=1604696827;0;0;0;0
+Harry Potter;36;25;25;36;https://raw.githubusercontent.com/KostaSav/hp-api/master/data/characters.json;https://ik.imagekit.io/hpapi/harry.jpg;0;11;0;0
+Avatar · The Last Airbender;483;483;0;0;https://last-airbender-api.fly.dev/api/v1/characters?perPage=1000;https://vignette.wikia.nocookie.net/avatar/images/d/d4/Bolin.png/revision/latest?cb=20150406232314;0;0;0;0
+Yo-kai Watch;440;440;440;0;https://yokaicodex.com/yokai/pandle#yokai-watch-2;https://yokaicodex.com/img/yokai/t/pandle.webp;0;0;0;0
+Digimon · Wikimon;1550;1550;40;0;https://wikimon.net/Abbadomon;https://wikimon.net/images/thumb/2/28/Abbadomon.jpg/120px-Abbadomon.jpg?20210919004221;0;0;0;0
+Digimon · Encyclopedia;3;3;3;0;https://digimon.net/reference/detail.php?directory_name=panoptemon;https://digimon.net/cimages/digimon/panoptemon.jpg;0;0;0;0
+Animal Crossing · Icons;413;413;413;0;https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Villagers.json;https://acnhcdn.com/latest/NpcIcon/brd09.png;0;0;0;0
+Pokémon · Pixels;1329;898;898;1329;https://github.com/Purukitto/pokemon-data.json;https://raw.githubusercontent.com/Purukitto/pokemon-data.json/master/images/pokedex/sprites/001.png;431;0;0;0
+Palworld · Icons;277;277;277;0;https://github.com/ICSharperNow/palworld-breeding-calculator;https://raw.githubusercontent.com/ICSharperNow/palworld-breeding-calculator/2d622d64140fc90b1ac913c139d91dfd150d15dd/data/raw/icons/SheepBall.webp;0;0;0;0
+Palworld · Paldex;137;137;137;0;https://github.com/mlg404/palworld-paldex-api;https://raw.githubusercontent.com/mlg404/palworld-paldex-api/9d613332b69599a1ad70625fc3f74b2efac353fb/public/images/paldeck/001.png;0;0;0;0
+Naruto · Portraits;68;68;0;68;https://github.com/sriniously/narutodb-website;https://static.wikia.nocookie.net/naruto/images/4/4b/A_Part_III.png;0;0;0;0
+One Piece · Crew;10;10;10;10;https://github.com/mayorbcode/anime-characters-API;https://raw.githubusercontent.com/mayorbcode/anime-characters-API/9a40dc545cad2cdcb1b342ec5aa6eb7e9b9edb2b/public/images/luffy.jpg;0;0;0;0
+TV series · TVmaze;1172;1172;151;1172;https://www.tvmaze.com/characters/1377684/wild-kratts-aviva-corcovado;https://static.tvmaze.com/uploads/images/medium_portrait/564/1411026.jpg;0;0;0;0
+Fluent Emoji;398;0;0;0;https://github.com/microsoft/fluentui-emoji;https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Grinning%20face/3D/grinning_face_3d.png;398;0;0;0
+Game-icons;272;0;0;0;https://github.com/game-icons/icons;https://raw.githubusercontent.com/game-icons/icons/master/carl-olsen/spider-alt.svg;272;0;0;0
+Noto Emoji;404;0;0;0;https://github.com/googlefonts/noto-emoji;https://raw.githubusercontent.com/googlefonts/noto-emoji/main/2D/png/128/emoji_u1f600.png;404;0;0;0
+Overwatch;55;0;0;55;https://overfast-api.tekrop.fr/heroes;https://d15f34w2p8l1cc.cloudfront.net/overwatch/985b06beae46b7ba3ca87d1512d0fc62ca7f206ceca58ef16fc44d43a1cc84ed.png;55;0;0;0
+Twemoji;402;0;0;0;https://github.com/jdecked/twemoji;https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f600.svg;402;0;0;0
+Zelda · Breath of the Wild;164;0;0;0;https://api.hyrule-compendium.com/v3/compendium/all;https://raw.githubusercontent.com/gadhagod/Hyrule-Compendium-API/master/images/BOTW/treasure_octorok.png;164;0;0;0
+Zelda · Tears of the Kingdom;202;0;0;0;https://api.hyrule-compendium.com/v3/compendium/all?game=totk;https://raw.githubusercontent.com/gadhagod/Hyrule-Compendium-API/master/images/TOTK/chuchu.png;202;0;0;0
+Zenless Zone Zero;65;0;0;65;https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/avatars.json;https://enka.network/ui/zzz/IconRole01.png;65;0;0;0
+Blobmoji;391;0;0;0;https://github.com/C1710/blobmoji;https://raw.githubusercontent.com/C1710/blobmoji/main/svg/emoji_u1f600.svg;0;391;0;0
+DiceBear;40;0;0;0;https://github.com/dicebear/dicebear;https://api.dicebear.com/9.x/bottts/svg?seed=Spot;0;40;0;0
+Duelyst;105;0;0;0;https://github.com/open-duelyst/duelyst;https://raw.githubusercontent.com/open-duelyst/duelyst/main/app/resources/profile_icons/abyssian_abyssalcrawler%402x.jpg;0;105;0;0
+Emojitwo;215;0;0;0;https://github.com/EmojiTwo/emojitwo;https://raw.githubusercontent.com/EmojiTwo/emojitwo/master/png/128/1f600.png;0;215;0;0
+Firefox Emoji;165;0;0;0;https://github.com/mozilla/fxemoji;https://raw.githubusercontent.com/mozilla/fxemoji/gh-pages/svgs/FirefoxEmoji/u1F600-grin.svg;0;165;0;0
+Gabby’s Dollhouse;11;0;0;0;https://www.gabbysdollhouse.com/characters;https://www.dreamworks.com/storage/cms-uploads/gabby-hero2.png;0;11;0;0
+Gophers (Go);438;0;0;0;https://github.com/egonelbre/gophers;https://raw.githubusercontent.com/egonelbre/gophers/master/icon/crying.png;0;438;0;0
+Heroes of the Storm;91;0;0;0;https://github.com/HeroesToolChest/heroes-images;https://raw.githubusercontent.com/HeroesToolChest/heroes-images/main/heroesimages/heroportraits/storm_ui_glues_draft_portrait_abathur.png;0;91;0;0
+Kirby;310;0;0;0;https://wikirby.com/wiki/Category:Characters;https://cdn.wikirby.com/2/29/KSA_Adeleine.png;0;310;0;0
+Open source mascots;48;0;0;0;https://github.com/aldeka/rustacean.net;https://raw.githubusercontent.com/aldeka/rustacean.net/main/site/assets/rustacean-flat-happy.png;0;48;0;0
+Monster Hunter World;87;0;0;87;https://github.com/gatheringhallstudios/MHWorldData;https://raw.githubusercontent.com/gatheringhallstudios/MHWorldData/master/images/monster/1.png;0;87;0;0
+Robohash;60;0;0;0;https://github.com/e1ven/Robohash;https://robohash.org/Spot.png?set=set1&size=300x300;0;60;0;0
+SerenityOS Emoji;332;0;0;0;https://github.com/SerenityOS/serenity/tree/master/Base/res/emoji;https://raw.githubusercontent.com/SerenityOS/serenity/master/Base/res/emoji/U%2B1F600.png;0;332;0;0
+Shattered Pixel Dungeon;59;0;0;0;https://github.com/00-Evan/shattered-pixel-dungeon;https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/core/src/main/assets/sprites/bat.png;0;59;0;0
+SuperTux;56;0;0;0;https://github.com/SuperTux/supertux;https://raw.githubusercontent.com/SuperTux/supertux/master/data/images/creatures/snowball/snowball-1.png;0;56;0;0
+Superpowers · CC0 packs;83;0;0;0;https://github.com/sparklinlabs/superpowers-asset-packs;https://raw.githubusercontent.com/sparklinlabs/superpowers-asset-packs/master/medieval-fantasy/monsters/bat.png;0;83;0;0
+TFT · Little Legends;514;0;0;514;https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/companions.json;https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_akalidragon_beatmaker_tier1.png;0;514;0;0
+Tossface;395;0;0;0;https://github.com/toss/tossface;https://raw.githubusercontent.com/toss/tossface/main/dist/svg/u1F600.svg;0;395;0;0
+Harry Potter · Potter DB;2783;0;0;2783;https://api.potterdb.com/v1/characters;https://static.wikia.nocookie.net/harrypotter/images/5/57/Huff_boy_FR4_MA.jpg;0;0;2783;0
+Marvel Champions;517;0;0;517;https://github.com/zzorba/marvelsdb-json-data;https://marvelcdb.com/bundles/cards/01001b.png;0;0;517;0
+Star Wars Unlimited;696;0;0;0;https://github.com/Team-Zura/swu-cards-json;https://cdn.swu-db.com/images/cards/SOR/001.png;0;0;696;0
+Comics · FiveThirtyEight;868;0;0;400;https://github.com/fivethirtyeight/data/tree/master/comic-characters;;0;0;868;0
+Italian Brainrot;68;0;0;0;https://github.com/balaboom123/awesome-italian-brainrot;https://upload.wikimedia.org/wikipedia/commons/e/e3/Ballerina_Cappucina.webp;0;0;68;0
+Dungeons & Dragons · SRD;322;0;0;0;https://github.com/5e-bits/5e-database;https://www.dnd5eapi.co/api/images/monsters/acolyte.png;0;0;322;0
+Mascots · Wikidata;563;0;0;0;https://query.wikidata.org/;https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ai-chan.png/330px-Ai-chan.png;0;0;563;0
+Anime & Manga · Fandom wikis;116147;0;0;0;https://huggingface.co/datasets/mrzjy/AnimeMangaCharacters-247K;https://static.wikia.nocookie.net/beelzebubjou-no-okinimesu-mama/images/c/c1/Adrammelech-Anime.png;0;0;0;116147
+Anime · AniList;95698;0;0;0;https://anilist.co;https://s4.anilist.co/file/anilistcdn/character/large/b40-MNypXsxSRb1R.png;0;0;0;95698
+Fictional characters · Wikidata;222;0;0;0;https://query.wikidata.org/;https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2018-10-08_Shooting_at_2018_Summer_Youth_Olympics_%E2%80%93_Girls%27_10_metre_air_rifle_%28Martin_Rulsch%29_138.jpg/960px-2018-10-08_Shooting_at_2018_Summer_Youth_Olympics_%E2%80%93_Girls%27_10_metre_air_rifle_%28Martin_Rulsch%29_138.jpg;0;0;0;222
+Comics · Comic Vine;115741;0;0;0;https://comicvine.gamespot.com/lightning-lad/4005-1253/;https://comicvine.gamespot.com/a/uploads/original/11111/111113340/10196689-lld.jpg;0;0;0;115741
+Mascots · Wikimedia Commons;2675;0;0;0;https://commons.wikimedia.org;https://upload.wikimedia.org/wikipedia/commons/a/a0/Ai-chan_I_Want_You.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled;0;0;0;2675
+Funko Pop!;1517;0;0;0;https://github.com/annsonn/funko-pop-catalog;https://mascodex-api.shy-truth-5cb7.workers.dev/assets/funko/harry-potter-01-harry-potter-c00ed4.webp;0;0;0;1517
+LEGO · Minifigures;15251;0;0;0;https://rebrickable.com/minifigs/fig-000001/;https://cdn.rebrickable.com/media/sets/fig-000001/55726.jpg;0;0;0;15251
+AFK Arena · AFK Global;250;0;0;0;https://www.afk.global;https://www.afk.global/images/characters/afk-arena/portrait/adrian-elyse.webp;0;0;0;250
+Korea · Local mascots (AKS);142;0;0;0;http://dh.aks.ac.kr/~dh_edu/wiki;http://dh.aks.ac.kr/~dh_edu/wiki/images/d/d2/%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%EC%A4%91%EA%B5%AC.jpg;0;0;0;142
+Cartoons · BCDB;367;0;0;0;https://www.bcdb.com;https://d3fqcw7g9ujmkn.cloudfront.net/disney/char/pete.jpg;0;0;0;367
+BE@RBRICK · Gauntlet Gallery;4879;0;0;0;https://gauntlet.gallery/pages/bearbrick-index;https://cdn.shopify.com/s/files/1/0658/3179/6871/files/gg-bearbrick-reference-e8b6751900cd172f18b6.png?v=1792362115;0;0;0;4879
+Blind boxes · Blind Box Tracker;8366;0;0;0;https://www.blindboxtracker.com;https://www.blindboxtracker.com/assets/collections/smiskis/series_one/littlesmiskihugging.webp;0;0;0;8366
+Mascots · Brandbornn;154;0;0;0;https://mascotdatabase.lovable.app;https://upload.wikimedia.org/wikipedia/commons/f/fc/Blue_Jays_Mascot%2C_Toronto_Blue_Jays_5%2C_Baltimore_Orioles_1%2C_Rogers_Centre%2C_Toronto%2C_Ontario_%2829358620863%29.jpg;0;0;0;154
+CollectA · Official catalogue;767;0;0;0;https://collecta.biz;https://collecta.biz/collecta_files/products/80059.jpg;0;0;0;767
+Dragon Ball Super Fusion World · Cards;454;0;0;0;https://www.dbs-cardgame.com/fw/en/;https://www.dbs-cardgame.com/fw/images/cards/card/en/ST02-001_f.webp;0;0;0;454
+Dragon Ball Super Masters · Cards;787;0;0;0;https://www.dbs-cardgame.com/us-en/;https://www.dbs-cardgame.com/images/cardlist/cardimg/BT32-001.png;0;0;0;787
+Dislyte · Official;70;0;0;0;https://dislyte.farlightgames.com/;https://dislyte.farlightgames.com/img/common/roles/key1_9.webp;0;0;0;70
+Disney Doorables · MyDoorables;845;0;0;0;https://www.mydoorables.com;https://ynnrxucsijyewvxcflmc.supabase.co/storage/v1/object/public/submissions/doorables/0fa6cb1b-b243-4c59-b1c8-8585f965dcb0/cd82cdfc-03a7-4881-a8a7-3b982cd778bc-1778801155102.png;0;0;0;845
+Dragon Village Collection · Wiki;559;0;0;0;https://dvc.wiki.gg;https://dvc.wiki.gg/images/Abaddon_Egg_Artwork.png?694889;0;0;0;559
+Ever After High · EAH Merch;210;0;0;0;https://eahmerch.com;https://2.bp.blogspot.com/-6Z1jLDnEMwo/V1z9bs2bnII/AAAAAAAAl5w/JffKKOVdJSYTEIxuML-9F-p9p1W0rdJigCLcB/s1600/2-in-1-Castle-Playset-1.jpg;0;0;0;210
+Flesh and Blood · Cards;195;0;0;0;https://cards.fabtcg.com/card/dtd007/;https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/DTD007_BACK.webp;0;0;0;195
+Barbie · Fashiondollz;1237;0;0;0;https://fashiondollz.de;https://fashiondollz.de/wp-content/uploads/2026/11/2026_Barbie_Signature_Kenbassadors_Lenny_Kravitz_Ken_Doll_JBJ43_7.jpg;0;0;0;1237
+Star Wars · Galactic Figures;4246;0;0;0;https://galacticfigures.com;https://galacticfigures.com/images/actionFigures/The-30th-Anniversary-Collection/The-30th-Anniversary-Collection-Clone-Trooper-Training-Fatigue_Big_2.jpg;0;0;0;4246
+Gashapon · Bandai official shop;416;0;0;0;https://bandainamco-am.co.jp;https://bandai-a.akamaihd.net/bc/img/model/b/1000262107_1.jpg;0;0;0;416
+Grand Archive · Cards;945;0;0;0;https://index.gatcg.com;https://api.gatcg.com/cards/images/eslfpwkkbb.jpg;0;0;0;945
+Good Smile · Official site;6813;0;0;0;https://www.goodsmile.info;https://images.goodsmile.info/cgm/images/product/20231221/15365/124885/large/8b79c694d8158da341700f1c239290e5.jpg;0;0;0;6813
+Comics · Ink & Power;15;0;0;0;https://ink-power.de;https://ink-power.de/cms-api/media/file/batman-1-800x800.png;0;0;0;15
+Girls' Frontline · IOP Wiki;460;0;0;0;https://iopwiki.com;https://iopwiki.com/images/c/ce/43M.png;0;0;0;460
+Jellycat · Jelly Collector;1503;0;0;0;https://jellycollector.com;https://jellycollector.com/media/2020/06/bashfulbunnybeigesmall.jpg;0;0;0;1503
+Neopets · Jellyneo Rainbow Pool;3915;0;0;0;https://wardrobe.jellyneo.net/rainbow-pool/;https://pets.neopets.com/cp/g3m4n4sf/1/5.png;0;0;0;3915
+Kaiju figures · Kaiju Battle;1652;0;0;0;https://www.kaijubattle.net;https://cdn1.artcltn.com/storage/18662/a1ff8a6e-8ba1-4dab-a3b4-cba9e5b29f84/236377931.jpg;0;0;0;1652
+Kamen Rider · Zukan;2400;0;0;0;https://www.kamen-rider-official.com;https://www.kamen-rider-official.com/uploads/kamen_rider_member/s3_list_image/179/5222fb4e-107b-4984-91ab-6821e82c131e.png;0;0;0;2400
+Limbus Company · LimbusDeck;200;0;0;0;https://limbusdeck.com;https://assets.limbusdeck.com/identities/full/haute-couture-le-noir-b2f-dyehouse-ishmael.webp;0;0;0;200
+Legends of Runeterra · Cards;1113;0;0;0;https://github.com/noxelisdev/LoR_DDragon;https://dd.b.pvp.net/latest/set1/en_us/img/cards/01IO015-full.png;0;0;0;1113
+Littlest Pet Shop · LPS Merch;6386;0;0;0;https://lpsmerch.com;https://4.bp.blogspot.com/-glUY6yVf67c/WMWkvZTzv_I/AAAAAAAAueg/fHmlFYnwqyMfHekKGnZH_RsumNSYgqKNwCLcB/s1600/222-Basset-Hound-1.jpg;0;0;0;6386
+Mascots · Mascot Hall of Fame;49;0;0;0;https://mascothalloffame.com;https://mascothalloffame.com/wp-content/uploads/2026/04/Aubie-scaled.png;0;0;0;49
+Mascots · Max Mascot Madness;367;0;0;0;https://www.maxmascotmadness.com;https://www.maxmascotmadness.com/static/mascots/kansas-jayhawks.png;0;0;0;367
+Monster High · MH Merch;1494;0;0;0;https://mh-merch.com;https://1.bp.blogspot.com/-gVg5ZUvc3sU/Vvehed-VohI/AAAAAAAAis0/zCTUJ1XpZdIo-CS6l9Jh0N3vdOGQ3DTTw/s1600/Spectra-Floating-Bed-Playset-1.jpg;0;0;0;1494
+Minecraft · Minecraft Merch;2311;0;0;0;https://minecraft-merch.com;https://1.bp.blogspot.com/-1FkvizWSpfI/X00ys_nQ47I/AAAAAAAAons/6jxecizqhPEydkZeslj0SKbfNLM1kH9hQCLcBGAsYHQ/s1600/Adriene-Mini-Figure-Series-20.jpg;0;0;0;2311
+My Little Pony · MLP Merch;6097;0;0;0;https://data.mlpmerch.com;https://1.bp.blogspot.com/-RkT8Amlnk5o/W60_aIwVa_I/AAAAAAABSR0/7kAVOwHaPcwLwK_1Sxnz2sNY_WDgz2aRACLcBGAs/s1600/4-Speed-Big-Brother-Year-5-MLP-G1-1.jpg;0;0;0;6097
+Monster Sanctuary · Wiki;98;0;0;0;https://monstersanctuary.wiki.gg;https://monstersanctuary.wiki.gg/images/Aazerach_journal.png?880c65;0;0;0;98
+NECA · Official store;299;0;0;0;https://store.necaonline.com;https://cdn.shopify.com/s/files/1/1227/0654/files/Magical_Blind_Box_with_Golden_Sparkles.png;0;0;0;299
+Nendoroid · Nendoroid Heaven;3349;0;0;0;https://nendoroid-heaven.com;https://1.bp.blogspot.com/-TV0AGzwaae8/X4Nczm2XtuI/AAAAAAABl70/LgbYbcxUlF8fYUqLErYXtz9dZO4wXIFTQCLcBGAsYHQ/s800/708-22-Bilibili%2BMacro%2BLink-BML-2016-Mascots-Nendoroid-1.jpg;0;0;0;3349
+Clipart · OpenClipart;10903;0;0;0;https://openclipart.org;https://openclipart.org/image/800px/357956;0;0;0;10903
+Papo · Official shop;619;0;0;0;https://www.papo-france.com;https://cdn.shopify.com/s/files/1/0927/1456/6007/files/55103.png;0;0;0;619
+Path to Nowhere · Wiki;150;0;0;0;https://pathtonowhere.wiki.gg;https://pathtonowhere.wiki.gg/images/Adela_Prisonphoto.png?5421b1;0;0;0;150
+Plush · Plush Hunt;48193;0;0;0;https://plushhunt.com;https://plushhunt.com/images/hosted/570ac431ca29-800.webp;0;0;0;48193
+Pokémon figures · PokéFig;15166;0;0;0;https://pokefig.com;https://shnwmhedcfrjzzdvmfxv.supabase.co/storage/v1/object/public/figures/auldey1st-sets/auldey1st-set-b.jpg;0;0;0;15166
+Funko Pop! · Pop Vinyls;1897;0;0;0;https://popvinyls.com;https://popvinyls.com/assets/popvinyls.com/wp-content/uploads/2014/02/01-Batman.jpg;0;0;0;1897
+Blind boxes · Redol;1956;0;0;0;https://redol.ai;https://redol.ai/products/blind-box-3d/catalog/baby-three-400-v2/thumbs/beaver.webp;0;0;0;1956
+Safari Ltd · Official shop;770;0;0;0;https://www.safariltd.com;https://cdn.shopify.com/s/files/1/2281/5369/files/c5gcme81uywggmlg0x8k.jpg;0;0;0;770
+San-X · Characters;213;0;0;0;https://www.san-x.co.jp;https://www.san-x.co.jp/uploads/1769161019350-8ff4hwulyjq/1.webp;0;0;0;213
+Schleich · Animobil;619;0;0;0;https://animobil.info/schleich/;http://animobil.info/schleich/wit-icons/10001.jpg;0;0;0;619
+Transformers · Seibertron;4080;0;0;0;https://www.seibertron.com;https://www.seibertron.com/images/toys/files/308/r_sega-mega-drive-megatron-067.jpg;0;0;0;4080
+Super7 · Official store;1716;0;0;0;https://super7.com;https://cdn.shopify.com/s/files/1/2726/1450/files/S7_Peanuts2_FunFunMini_SocialImages_white-03-2048.jpg;0;0;0;1716
+Tamashii Nations · Tamashii Web;6882;0;0;0;https://tamashiiweb.com;https://tamashiiweb.com/storage/images/products/imported/item_0000000001_02.jpg;0;0;0;6882
+Temtem · Temtem Wiki;163;0;0;0;https://temtem.wiki.gg;https://temtem.wiki.gg/images/Gorong_full_render.png?56809f;0;0;0;163
+Transformers · TFU Toy DB;3808;0;0;0;https://transformers-universe.com;https://transformers-universe.com/images/ToyDB_Pics/5000/5159.jpg;0;0;0;3808
+Toys · The Toy Pool;14075;0;0;0;https://thetoypool.com;https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjw9WW9iLyzJ1rYaCcG12Ya-Z7tRNLIg4AErUciNUOVUDNwWMpGR5XY0goPZ80Vb9jyXdXxRWG7RbIubgiNkrRqGsVOc3baI0MY9UL-ax_TgliTWh8nB6vc-hFNOPd8cbJCUiJzFiVYa_Yg2LV_1OgcBeoLNN7y8CeeGgydMzk8sZJJzfVkGPntc_8qvy0c/s1600/Akiko-Kittyama-Series-1-Mirror-Mi-MGA-Doll-1.jpg;0;0;0;14075
+Ultraman · Kaiju Encyclopedia;278;0;0;0;https://tsuburaya-prod.com;https://tsuburaya-prod.com/wp-content/uploads/2026/12/Molenmaius-Profile.jpg;0;0;0;278
+World of Warcraft · Battle Pets;1009;0;0;0;https://www.warcraftpets.com;https://cdn2.warcraftpets.com/images/pets/big/anubisath-idol.v36c3ae4d9b5ccaaff1c79159f866c0c019b23965.jpg;0;0;0;1009
+Yuru-chara · morettiamye dataset;177;0;0;0;https://github.com/morettiamye/yuru-chara/tree/master/images/marimokkori;https://raw.githubusercontent.com/morettiamye/yuru-chara/master/images/marimokkori/1.jpg;0;0;0;177
+Yuru-chara · yuru-character.com;4686;0;0;0;https://yuru-character.com;https://yuru-character.com/media/reviewed-character-cutouts/ranking-20260906-137.webp;0;0;0;4686
+Pokémon TCG · TCGdex;6958;0;0;0;https://tcgdex.dev/;https://assets.tcgdex.net/en/tcgp/P-A/001/high.webp;0;0;0;6958
+A Hat in Time · Wiki;48;0;0;0;https://ahatintime.fandom.com;https://static.wikia.nocookie.net/a-hat-in-time/images/0/03/HatKidUpdatedRender.webp/revision/latest?cb=20260520205737;0;0;0;48
+Ace Attorney · Wiki;44;0;0;0;https://aceattorney.fandom.com;https://static.wikia.nocookie.net/aceattorney/images/2/23/Unknown_Person.png/revision/latest?cb=20250313011327;0;0;0;44
+Adopt Me! · Wiki;762;0;0;0;https://adoptme.fandom.com;https://static.wikia.nocookie.net/adoptme/images/1/1d/The_Arctic_Reindeer_Display.png/revision/latest?cb=20191231033232;0;0;0;762
+Adventure Time · Wiki;1129;0;0;0;https://adventuretime.fandom.com;https://static.wikia.nocookie.net/adventuretimewithfinnandjake/images/7/7c/Amoeba.png/revision/latest?cb=20120927053211;0;0;0;1129
+AFK Arena · Wiki;66;0;0;0;https://afk-arena.fandom.com;https://static.wikia.nocookie.net/afk-arena/images/8/88/Frontline-strategy.jpg/revision/latest?cb=20190810102735;0;0;0;66
+AFK Journey · Wiki;187;0;0;0;https://afk-journey.fandom.com;https://static.wikia.nocookie.net/afk-journey/images/d/d5/Cecia.png/revision/latest?cb=20251227163719;0;0;0;187
+Alphablocks · Wiki;5;0;0;0;https://alphablocks.fandom.com;https://static.wikia.nocookie.net/alphablocks/images/3/30/AB_C.png/revision/latest?cb=20260716194739;0;0;0;5
+American Dad! · Wiki;1561;0;0;0;https://americandad.fandom.com;https://static.wikia.nocookie.net/americandad/images/0/0d/AmericanDad_09_Stan_v1F.jpg/revision/latest?cb=20101130170500;0;0;0;1561
+Amphibia · Wiki;173;0;0;0;https://amphibia.fandom.com;https://static.wikia.nocookie.net/amphibiapedia/images/a/ab/RenderedAnneBoonchuy.Debut.png/revision/latest?cb=20211110174358;0;0;0;173
+Angry Birds · Wiki;763;0;0;0;https://angrybirds.fandom.com;https://static.wikia.nocookie.net/angrybirds/images/8/81/BombSVG.svg/revision/latest?cb=20261123230500;0;0;0;763
+Animal Crossing · Wiki;445;0;0;0;https://animalcrossing.fandom.com;https://static.wikia.nocookie.net/animalcrossing/images/a/a7/Agent_S_NH.png/revision/latest?cb=20200719092526;0;0;0;445
+Animal Jam · Wiki;3179;0;0;0;https://animaljam.fandom.com;https://static.wikia.nocookie.net/animaljam/images/9/91/Updated_Bunny.png/revision/latest?cb=20170330205931;0;0;0;3179
+Animaniacs · Wiki;461;0;0;0;https://animaniacs.fandom.com;https://static.wikia.nocookie.net/animaniacs/images/d/d2/Brain_official_art.png/revision/latest?cb=20220726214712;0;0;0;461
+Anpanman · Wiki;18;0;0;0;https://anpanman.fandom.com;https://static.wikia.nocookie.net/anpanman/images/6/6a/Anpanman1.png/revision/latest?cb=20110728105417;0;0;0;18
+Ape Escape · Wiki;138;0;0;0;https://apeescape.fandom.com;https://static.wikia.nocookie.net/sarugetchu/images/7/7c/Ape_Escape_P_EUROPE.png/revision/latest?cb=20130223083810;0;0;0;138
+Apex Legends · Wiki;92;0;0;0;https://apexlegends.fandom.com;https://static.wikia.nocookie.net/apexlegends_gamepedia_en/images/a/a9/Bangalore_Legend_Card.png/revision/latest?cb=20191001192646;0;0;0;92
+Arthur · Wiki;1154;0;0;0;https://arthur.fandom.com;https://static.wikia.nocookie.net/arthur/images/6/63/Alberto.png/revision/latest?cb=20111111232418;0;0;0;1154
+Attack on Titan · Wiki;81;0;0;0;https://attackontitan.fandom.com;https://static.wikia.nocookie.net/shingekinokyojin/images/2/2e/Annie_Leonhart_character_image.png/revision/latest?cb=20210410134101;0;0;0;81
+Avatar · Wiki;383;0;0;0;https://avatar.fandom.com;https://static.wikia.nocookie.net/avatar/images/2/21/Into_The_Inferno_Aang.png/revision/latest?cb=20131009060746;0;0;0;383
+Azur Lane · Wiki;74;0;0;0;https://azurlane.koumakan.jp;https://azurlane.netojuu.com/images/c/c0/Ajax.png;0;0;0;74
+Baby Shark · Wiki;123;0;0;0;https://pinkfong.fandom.com;https://static.wikia.nocookie.net/pinkfong/images/b/be/Bebba.png/revision/latest?cb=20180812155840;0;0;0;123
+Bakugan · Wiki;637;0;0;0;https://bakugan.fandom.com;https://static.wikia.nocookie.net/bakugan/images/3/3d/Preyas_ii.jpg/revision/latest?cb=20180717023240;0;0;0;637
+Baldi's Basics · Wiki;34;0;0;0;https://baldis-basics-in-education-and-learning.fandom.com;https://static.wikia.nocookie.net/baldis-basics-in-education-and-learning/images/4/4a/Blackboardposenew_orig.png/revision/latest?cb=20200227205426;0;0;0;34
+Banjo-Kazooie · Wiki;173;0;0;0;https://banjokazooie.fandom.com;https://static.wikia.nocookie.net/banjokazooie/images/2/2c/Brentilda.png/revision/latest?cb=20120724070958;0;0;0;173
+Barney · Wiki;359;0;0;0;https://barney.fandom.com;https://static.wikia.nocookie.net/barney/images/7/7e/Moonkininfobox.png/revision/latest?cb=20190623232449;0;0;0;359
+Battle Spirits · Cards;9636;0;0;0;https://battle-spirits.fandom.com;https://static.wikia.nocookie.net/battle-spirits/images/f/f0/CB13-X06_CB27.png/revision/latest?cb=20230317135314;0;0;0;9636
+Bayonetta · Wiki;167;0;0;0;https://bayonetta.fandom.com;https://static.wikia.nocookie.net/bayonetta/images/8/87/Enzo_%28Bayonetta_3%29_Render.png/revision/latest?cb=20220913161949;0;0;0;167
+Bee Swarm Simulator · Wiki;23;0;0;0;https://bee-swarm-simulator.fandom.com;https://static.wikia.nocookie.net/bee-swarm-simulator/images/c/cf/New_Basic_Bee_hive_Slot.png/revision/latest?cb=20260401033147;0;0;0;23
+Ben 10 · Wiki;1347;0;0;0;https://ben10.fandom.com;https://static.wikia.nocookie.net/ben10/images/6/68/Ahpuchforreal.png/revision/latest?cb=20201224080401;0;0;0;1347
+Beyblade · Wiki;82;0;0;0;https://beyblade.fandom.com;https://static.wikia.nocookie.net/beyblade/images/c/cb/AsamiBeyblade.PNG/revision/latest?cb=20110301160527;0;0;0;82
+Big City Greens · Wiki;1009;0;0;0;https://bigcitygreens.fandom.com;https://static.wikia.nocookie.net/countryclub9732/images/f/f2/Profile_-_Bill_Green.png/revision/latest?cb=20200703050607;0;0;0;1009
+Bionicle · BS01 · Wiki;445;0;0;0;https://biosector01.com;https://biosector01.com/w/images/bs01/6/6f/MNOG_Amaya.svg;0;0;0;445
+Bionicle · Wiki;151;0;0;0;https://bionicle.fandom.com;https://static.wikia.nocookie.net/bionicle/images/a/aa/Airwatcher.jpg/revision/latest?cb=20061013201301;0;0;0;151
+Black Clover · Wiki;94;0;0;0;https://blackclover.fandom.com;https://static.wikia.nocookie.net/blackclover/images/0/0c/TBA.png/revision/latest?cb=20150320114312;0;0;0;94
+BlazBlue · Wiki;5;0;0;0;https://blazblue.fandom.com;https://static.wikia.nocookie.net/blazblue/images/b/bf/Rachel_Alucard_%28Centralfiction%2C_Character_Select_Artwork%29.png/revision/latest?cb=20161019134946;0;0;0;5
+Bleach · Wiki;245;0;0;0;https://bleach.fandom.com;https://static.wikia.nocookie.net/bleach/images/a/a1/Ep414AizenTYBWProfile.png/revision/latest?cb=20260912235200&path-prefix=en;0;0;0;245
+Bloodborne · Wiki;201;0;0;0;https://bloodborne.fandom.com;https://static.wikia.nocookie.net/bloodborne/images/6/65/Bloodborne_Cleric_Beast_Boss_Fight_1/revision/latest?cb=20150326180538;0;0;0;201
+Bloons · Wiki;95;0;0;0;https://bloons.fandom.com;https://static.wikia.nocookie.net/b__/images/6/61/BlueBloon_CardArt.png/revision/latest?cb=20240605033008&path-prefix=bloons;0;0;0;95
+Blue Archive · Wiki;151;0;0;0;https://bluearchive.fandom.com;https://static.wikia.nocookie.net/blue-archive/images/5/5e/Mutsuki_Suit_Icon.png/revision/latest?cb=20240221152428;0;0;0;151
+Blue Lock · Wiki;154;0;0;0;https://bluelock.fandom.com;https://static.wikia.nocookie.net/bluelock/images/1/15/Anri_Teieri.png/revision/latest?cb=20191027131709;0;0;0;154
+Blue's Clues · Wiki;738;0;0;0;https://bluesclues.fandom.com;https://static.wikia.nocookie.net/thebluescluesencyclopedia/images/9/96/Boogie_Woogie_bright_png.png/revision/latest?cb=20240212235811;0;0;0;738
+Bluey · Wiki;123;0;0;0;https://blueypedia.fandom.com;https://static.wikia.nocookie.net/blueypedia/images/3/3e/Bluey-Celebrating.png/revision/latest?cb=20260320043302;0;0;0;123
+Bob the Builder · Wiki;122;0;0;0;https://btb.fandom.com;https://static.wikia.nocookie.net/btb/images/f/f3/Scoop%27sInCharge30.png/revision/latest?cb=20261017134005;0;0;0;122
+Bomberman · Wiki;384;0;0;0;https://bomberman.fandom.com;https://static.wikia.nocookie.net/bomberman/images/c/cd/Bat_Bomber_3.png/revision/latest?cb=20110510001641;0;0;0;384
+Borderlands · Wiki;2143;0;0;0;https://borderlands.fandom.com;https://static.wikia.nocookie.net/borderlands/images/1/13/Peter.jpg/revision/latest?cb=20121031044948;0;0;0;2143
+Bratz · Wiki;398;0;0;0;https://bratz.fandom.com;https://static.wikia.nocookie.net/bratzfan/images/9/95/Cloe.jpg/revision/latest?cb=20220228223325;0;0;0;398
+Brave Frontier · Wiki;2479;0;0;0;https://bravefrontierglobal.fandom.com;https://static.wikia.nocookie.net/bravefrontierglobal/images/c/c2/Unit_ills_full_40021.png/revision/latest?cb=20131111140937;0;0;0;2479
+Brawl Stars · Wiki;60;0;0;0;https://brawlstars.fandom.com;https://static.wikia.nocookie.net/brawlstars/images/8/8a/Colt_Skin-Default.png/revision/latest?cb=20260907174546;0;0;0;60
+Brawlhalla · Wiki;70;0;0;0;https://brawlhalla.fandom.com;https://static.wikia.nocookie.net/brawlhalla_gamepedia/images/4/45/B%C3%B6dvar_Blue.png/revision/latest?cb=20210315004530;0;0;0;70
+Bubble Guppies · Wiki;308;0;0;0;https://bubbleguppies.fandom.com;https://static.wikia.nocookie.net/bubbleguppies/images/0/08/Kitchen_Song_L.png/revision/latest?cb=20151124000648;0;0;0;308
+Buddyfight · Cards;5186;0;0;0;https://buddyfight.fandom.com;https://static.wikia.nocookie.net/buddyfight/images/e/e1/TD05-0008EN.png/revision/latest?cb=20140714032727;0;0;0;5186
+Bugsnax · Wiki;148;0;0;0;https://bugsnax.fandom.com;https://static.wikia.nocookie.net/bugsnax/images/1/1f/Young_Horses_logo.png/revision/latest?cb=20220519001630;0;0;0;148
+Caillou · Wiki;90;0;0;0;https://caillou.fandom.com;https://static.wikia.nocookie.net/caillou/images/1/11/A_surprise_for_miss_martin.png/revision/latest?cb=20190617044547;0;0;0;90
+Cardfight!! Vanguard · Cards;20577;0;0;0;https://cardfight.fandom.com;https://static.wikia.nocookie.net/cardfight/images/b/b1/V-TB01-047EN-C_%28Sample%29.png/revision/latest?cb=20210306045405;0;0;0;20577
+Care Bears · Wiki;193;0;0;0;https://carebears.fandom.com;https://static.wikia.nocookie.net/carebears/images/9/9d/Beastly_caringquest.png/revision/latest?cb=20250208211607;0;0;0;193
+Castle Crashers · Wiki;69;0;0;0;https://castlecrashers.fandom.com;https://static.wikia.nocookie.net/castlecrashers/images/3/36/Castle_green_knight_portrait.png/revision/latest?cb=20250821184114;0;0;0;69
+Castlevania · Wiki;229;0;0;0;https://castlevania.fandom.com;https://static.wikia.nocookie.net/castlevania/images/e/ef/Slimey_BarSinister_-_Simon%27s_Quest_-_01.png/revision/latest?cb=20221119200906;0;0;0;229
+CatDog · Wiki;85;0;0;0;https://catdog.fandom.com;https://static.wikia.nocookie.net/catdog/images/0/08/1333111750252.png/revision/latest?cb=20120626082605;0;0;0;85
+Chainsaw Man · Wiki;47;0;0;0;https://chainsaw-man.fandom.com;https://static.wikia.nocookie.net/chainsaw-man/images/d/dc/Akane_anime_design.png/revision/latest?cb=20221007101552;0;0;0;47
+Chaotic · Wiki;500;0;0;0;https://chaotic.fandom.com;https://static.wikia.nocookie.net/chaotic/images/7/74/Chaor.png/revision/latest?cb=20210812222224;0;0;0;500
+Chiikawa · Wiki;15;0;0;0;https://chiikawa.fandom.com;https://static.wikia.nocookie.net/chiikawa/images/2/2e/OneRamenYoroiSan.png/revision/latest?cb=20240709071623;0;0;0;15
+Chip 'n Dale · Wiki;16;0;0;0;https://chipndale.fandom.com;https://static.wikia.nocookie.net/rescuerangers/images/5/51/Chip.jpeg/revision/latest?cb=20201110103434;0;0;0;16
+Chowder · Wiki;211;0;0;0;https://chowder.fandom.com;https://static.wikia.nocookie.net/chowder/images/7/77/Chows2.png/revision/latest?cb=20180120223853;0;0;0;211
+Chrono Trigger · Wiki;99;0;0;0;https://chrono.fandom.com;https://static.wikia.nocookie.net/chrono/images/5/57/Lavos.png/revision/latest?cb=20210724172554;0;0;0;99
+Chuggington · Wiki;57;0;0;0;https://chuggington.fandom.com;https://static.wikia.nocookie.net/chuggington/images/d/d0/MainCurrentBrewster.jpeg/revision/latest?cb=20241226065543;0;0;0;57
+Clash of Clans · Wiki;80;0;0;0;https://clashofclans.fandom.com;https://static.wikia.nocookie.net/clashofclans/images/0/01/Archer_Render3.png/revision/latest?cb=20150722013926;0;0;0;80
+Cloudy with a Chance of Meatballs · Wiki;53;0;0;0;https://cloudywithachanceofmeatballs.fandom.com;https://static.wikia.nocookie.net/cloudywithachanceofmeatballs/images/5/5f/Regina.png/revision/latest?cb=20130408190709;0;0;0;53
+Club Penguin · Wiki;213;0;0;0;https://clubpenguin.fandom.com;https://static.wikia.nocookie.net/clubpenguin/images/8/85/CPT_514_Aunt_Arctic_yearbook.png/revision/latest?cb=20250531143723;0;0;0;213
+Cocomelon · Wiki;55;0;0;0;https://cocomelon.fandom.com;https://static.wikia.nocookie.net/cocomelon/images/b/b6/JJ.png/revision/latest?cb=20250613062948;0;0;0;55
+Code Lyoko · Wiki;297;0;0;0;https://codelyoko.fandom.com;https://static.wikia.nocookie.net/codelyoko/images/e/ec/AelitaThenAndNow.jpg/revision/latest?cb=20130324170210;0;0;0;297
+Cookie Run · Wiki;352;0;0;0;https://cookierunkingdom.fandom.com;https://static.wikia.nocookie.net/cookierunkingdom/images/e/e4/Angel_cookie.png/revision/latest?cb=20211105085612;0;0;0;352
+Coromon · Wiki;46;0;0;0;https://coromon.fandom.com;https://static.wikia.nocookie.net/coromon/images/0/0d/GHOST_WOLF_2_A_front.gif/revision/latest?cb=20200325002737;0;0;0;46
+Courage the Cowardly Dog · Wiki;292;0;0;0;https://courage.fandom.com;https://static.wikia.nocookie.net/courage/images/9/9a/Cajun_Fox.png/revision/latest?cb=20260911152211;0;0;0;292
+Craig of the Creek · Wiki;127;0;0;0;https://craigofthecreek.fandom.com;https://static.wikia.nocookie.net/craigofthecreek/images/f/f9/Scoot.jpg/revision/latest?cb=20231217223528;0;0;0;127
+Crash Bandicoot · Wiki;138;0;0;0;https://crashbandicoot.fandom.com;https://static.wikia.nocookie.net/crashban/images/3/3d/Koala_Kong_Crash_1.png/revision/latest?cb=20200706145327;0;0;0;138
+Cult of the Lamb · Wiki;156;0;0;0;https://cult-of-the-lamb.fandom.com;https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/56/Lamb.png/revision/latest?cb=20220920161036;0;0;0;156
+Cuphead · Wiki;163;0;0;0;https://cuphead.fandom.com;https://static.wikia.nocookie.net/cuphead/images/c/c3/Carrot.png/revision/latest?cb=20171028193841;0;0;0;163
+Curious George · Wiki;137;0;0;0;https://curious-george.fandom.com;https://static.wikia.nocookie.net/curious-george/images/b/ba/Bill.png/revision/latest?cb=20150528191019;0;0;0;137
+Dandy's World · Wiki;64;0;0;0;https://dandys-world-robloxhorror.fandom.com;https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/9/98/Rodger_Render.png/revision/latest?cb=20240807224442;0;0;0;64
+Danganronpa · Wiki;3;0;0;0;https://danganronpa.fandom.com;https://static.wikia.nocookie.net/danganronpa/images/7/79/Danganronpa_1_CG_-_Mondo_Owada_and_Daiya_Owada_final_race_%281%29.png/revision/latest?cb=20180228064239;0;0;0;3
+Danny Phantom · Wiki;280;0;0;0;https://dannyphantom.fandom.com;https://static.wikia.nocookie.net/dpwikia/images/3/3c/Render-_Danny_Phantom_stock_image.png/revision/latest?cb=20261006031223;0;0;0;280
+Dark Souls · Wiki;626;0;0;0;https://darksouls.fandom.com;https://static.wikia.nocookie.net/darksouls/images/7/7c/Bonewheel_Skeleton_II.png/revision/latest?cb=20140917041823;0;0;0;626
+Darkest Dungeon · Wiki;21;0;0;0;https://darkestdungeon.wiki.gg;https://darkestdungeon.wiki.gg/images/Grave_Robber.png?5815c0;0;0;0;21
+Darkwing Duck · Wiki;236;0;0;0;https://darkwingduck.fandom.com;https://static.wikia.nocookie.net/darkwingduck/images/3/39/Justice_Ducks_team.jpg/revision/latest?cb=20210208235023;0;0;0;236
+Dead by Daylight · Wiki;148;0;0;0;https://deadbydaylight.fandom.com;https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/e/ed/New_Store_Ghostface.png/revision/latest?cb=20220325045719;0;0;0;148
+Deadlock · Wiki;65;0;0;0;https://deadlock.wiki;https://cdn.deadlock.wiki/Deadlock_City_Never_Sleeps_Heroes.png;0;0;0;65
+Death Note · Wiki;48;0;0;0;https://deathnote.fandom.com;https://static.wikia.nocookie.net/deathnote/images/4/4d/Takada_elected.jpg/revision/latest?cb=20250630060124;0;0;0;48
+Deltarune · Wiki;57;0;0;0;https://deltarune.fandom.com;https://static.wikia.nocookie.net/deltarune/images/c/cc/Bloxer_artwork_concept.png/revision/latest?cb=20240314205241;0;0;0;57
+Demon Slayer · Wiki;96;0;0;0;https://kimetsu-no-yaiba.fandom.com;https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/4/43/Giyu_anime_design.png/revision/latest?cb=20190831073602;0;0;0;96
+Despicable Me · Wiki;615;0;0;0;https://despicableme.fandom.com;https://static.wikia.nocookie.net/despicableme/images/f/f0/DM3_Minions_.jpg/revision/latest?cb=20230531232107;0;0;0;615
+Detective Conan · Wiki;96;0;0;0;https://detectiveconan.fandom.com;https://static.wikia.nocookie.net/caseclosed/images/d/d6/Infobox_-_Cura%C3%A7ao.jpg/revision/latest?cb=20251220145200;0;0;0;96
+Devil May Cry · Wiki;117;0;0;0;https://devilmaycry.fandom.com;https://static.wikia.nocookie.net/devilmaycry/images/2/2d/PoC_Pluto.webp/revision/latest?cb=20260812222202;0;0;0;117
+Dexter's Laboratory · Wiki;295;0;0;0;https://dexterslab.fandom.com;https://static.wikia.nocookie.net/dexterslab/images/d/d6/011.JPG/revision/latest?cb=20130817192800;0;0;0;295
+Diablo · Wiki;1976;0;0;0;https://diablo.fandom.com;https://static.wikia.nocookie.net/diablo/images/6/6b/Beast.jpg/revision/latest?cb=20131231233715;0;0;0;1976
+Digimon · Wiki;1384;0;0;0;https://digimon.fandom.com;https://static.wikia.nocookie.net/digimon/images/9/92/Digimon.jpg/revision/latest?cb=20091212010859;0;0;0;1384
+Disney · Wiki;4790;0;0;0;https://disney.fandom.com;https://static.wikia.nocookie.net/disney/images/c/ca/Adonis.jpg/revision/latest?cb=20210921183753;0;0;0;4790
+Don't Starve · Wiki;616;0;0;0;https://dontstarve.fandom.com;https://static.wikia.nocookie.net/dont-starve-game/images/5/57/Wilson_idle_down.png/revision/latest?cb=20220802004850;0;0;0;616
+Donkey Kong · Wiki;451;0;0;0;https://donkeykong.fandom.com;https://static.wikia.nocookie.net/donkeykong/images/f/fe/YIDSbabydk.PNG/revision/latest?cb=20110910144949;0;0;0;451
+Doors · Wiki;116;0;0;0;https://doors-game.fandom.com;https://static.wikia.nocookie.net/doors-game/images/7/79/Jacky.webp/revision/latest?cb=20250202183716;0;0;0;116
+Dora the Explorer · Wiki;974;0;0;0;https://dora.fandom.com;https://static.wikia.nocookie.net/doratheexplorer/images/6/6e/Alica.png/revision/latest?cb=20220406120653;0;0;0;974
+Doraemon · Wiki;173;0;0;0;https://doraemon.fandom.com;https://static.wikia.nocookie.net/doraemon/images/4/43/Chammy_in_Nobita_and_the_Star_Floating_Whale.jpg/revision/latest?cb=20200227060325&path-prefix=en;0;0;0;173
+Dota Underlords · Wiki;211;0;0;0;https://dota2.fandom.com;https://static.wikia.nocookie.net/dota2_gamepedia/images/3/3f/Kunkka_BS_update_splash.jpeg/revision/latest?cb=20120420224133;0;0;0;211
+Dr. Stone · Wiki;11;0;0;0;https://dr-stone.fandom.com;https://static.wikia.nocookie.net/dr-stone/images/4/41/Darya_Nikitina_anime.png/revision/latest?cb=20201216120521;0;0;0;11
+Dragalia Lost · Wiki;502;0;0;0;https://dragalialost.fandom.com;https://static.wikia.nocookie.net/dragalialost_gamepedia_en/images/5/56/100004_01_r04_portrait.png/revision/latest?cb=20200701234313;0;0;0;502
+Dragon Ball · Wiki;371;0;0;0;https://dragonball.fandom.com;https://static.wikia.nocookie.net/dragonball/images/1/1f/Android_19_DBZ_Episode_130.png/revision/latest?cb=20210904181928;0;0;0;371
+Dragon City · Wiki;1528;0;0;0;https://dragoncity.fandom.com;https://static.wikia.nocookie.net/dragoncity/images/1/1f/Alpine_Dragon_2.png/revision/latest?cb=20250108004207;0;0;0;1528
+DragonVale · Wiki;938;0;0;0;https://dragonvale.fandom.com;https://static.wikia.nocookie.net/dragonvale/images/f/f6/AirDragonHatch.png/revision/latest?cb=20150618134234;0;0;0;938
+DreamWorks · Wiki;851;0;0;0;https://dreamworks.fandom.com;https://static.wikia.nocookie.net/dreamworks/images/d/df/Adam_Flayman_Profile.jpg/revision/latest?cb=20240121011900;0;0;0;851
+DuckTales · Wiki;661;0;0;0;https://ducktales.fandom.com;https://static.wikia.nocookie.net/scroogemcduck/images/9/96/Admiral_Grimmitz.jpg/revision/latest?cb=20180414073818;0;0;0;661
+Duel Masters · Cards;9753;0;0;0;https://duelmasters.fandom.com;https://static.wikia.nocookie.net/duelmasters/images/b/b5/Dmx9-10.jpg/revision/latest?cb=20200129180056;0;0;0;9753
+EarthBound · Wiki;67;0;0;0;https://earthbound.fandom.com;https://static.wikia.nocookie.net/earthbound/images/d/da/Ana_Clay_Model.png/revision/latest?cb=20190101192821;0;0;0;67
+Elden Ring · Wiki;615;0;0;0;https://eldenring.fandom.com;https://static.wikia.nocookie.net/eldenring/images/d/da/ER_Bloodhound_Knight.png/revision/latest?cb=20230521195229;0;0;0;615
+Enchantimals · Wiki;342;0;0;0;https://enchantimals.fandom.com;https://static.wikia.nocookie.net/enchantimals/images/a/ae/Profile_art_-_Bree_Bunny.jpg/revision/latest?cb=20190312174016;0;0;0;342
+Epic Seven · Fandom;122;0;0;0;https://epic-seven.fandom.com;https://static.wikia.nocookie.net/epic-seven/images/0/07/Ras_su.png/revision/latest?cb=20260322144726;0;0;0;122
+Evangelion · Wiki;38;0;0;0;https://evangelion.fandom.com;https://static.wikia.nocookie.net/evangelion/images/5/58/Optimus_Prime_scanning_Eva-1.jpg/revision/latest?cb=20181103041432;0;0;0;38
+Fairy Tail · Wiki;255;0;0;0;https://fairytail.fandom.com;https://static.wikia.nocookie.net/fairytail/images/a/a4/X791_Alzack.PNG/revision/latest?cb=20120805100112;0;0;0;255
+Fallout · Wiki;1809;0;0;0;https://fallout.fandom.com;https://static.wikia.nocookie.net/fallout/images/9/9a/FOT_radscorpion.png/revision/latest?cb=20081104161449;0;0;0;1809
+Family Guy · Wiki;2364;0;0;0;https://familyguy.fandom.com;https://static.wikia.nocookie.net/familyguy/images/1/1b/FamilyGuy_Single_MegMakeup_R7.jpg/revision/latest?cb=20200526171840;0;0;0;2364
+Fate · Wiki;1916;0;0;0;https://typemoon.fandom.com;https://static.wikia.nocookie.net/typemoon/images/5/56/April.png/revision/latest?cb=20221207040501;0;0;0;1916
+Final Fantasy TCG · Cards;1544;0;0;0;https://finalfantasytcg.fandom.com;https://static.wikia.nocookie.net/finalfantasytcg/images/8/8f/1-073c.png/revision/latest?cb=20121031004955;0;0;0;1544
+Final Fantasy · Wiki;3167;0;0;0;https://finalfantasy.fandom.com;https://static.wikia.nocookie.net/finalfantasy/images/1/19/FFIX_1000_Needles_2.png/revision/latest?cb=20210630143724;0;0;0;3167
+Fire Emblem Heroes · Wiki;2116;0;0;0;https://feheroes.fandom.com;https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/74/Alfonse_Prince_of_Askr_Face.webp/revision/latest?cb=20190920194850;0;0;0;2116
+Fire Emblem · Wiki;284;0;0;0;https://fireemblemwiki.org;https://cdn.fireemblemwiki.org/7/7f/Portrait_algol_fe13.png;0;0;0;284
+Fireman Sam · Wiki;73;0;0;0;https://firemansam.fandom.com;https://static.wikia.nocookie.net/firemansam/images/8/82/Dilys.png/revision/latest?cb=20170417102524;0;0;0;73
+Five Nights at Freddy's · Wiki;334;0;0;0;https://freddy-fazbears-pizza.fandom.com;https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/9/9a/CharlieTFC.png/revision/latest?cb=20220122183813;0;0;0;334
+Flapjack · Wiki;104;0;0;0;https://flapjack.fandom.com;https://static.wikia.nocookie.net/flapjack/images/e/ef/Flapjack_Happy_Render.png/revision/latest?cb=20260517161554;0;0;0;104
+Flight Rising · Familiars;1467;0;0;0;https://flightrising.fandom.com;https://static.wikia.nocookie.net/flightrising/images/3/33/Amaranth_Moth.png/revision/latest?cb=20130715014036;0;0;0;1467
+Fortnite · Wiki;5258;0;0;0;https://fortnite.fandom.com;https://static.wikia.nocookie.net/fortnite/images/3/35/Abstrakt_%28New%29_-_Outfit_-_Fortnite.png/revision/latest?cb=20200401160444;0;0;0;5258
+Foster's Home for Imaginary Friends · Wiki;180;0;0;0;https://goodtrouble.fandom.com;https://static.wikia.nocookie.net/thefosters/images/6/63/156468_5976.jpg/revision/latest?cb=20210305024207;0;0;0;180
+Franklin · Wiki;105;0;0;0;https://franklin.fandom.com;https://static.wikia.nocookie.net/franklin/images/2/22/Bear_Franklin_and_Friends.jpg/revision/latest?cb=20260901211051;0;0;0;105
+Fullmetal Alchemist · Wiki;65;0;0;0;https://fma.fandom.com;https://static.wikia.nocookie.net/fma/images/c/c7/Archer_ep31.jpg/revision/latest?cb=20100622120740;0;0;0;65
+Futurama · Wiki;691;0;0;0;https://futurama.fandom.com;https://static.wikia.nocookie.net/enfuturama/images/8/80/Antonio_Calculon.jpg/revision/latest?cb=20061202233823;0;0;0;691
+Garfield · Wiki;797;0;0;0;https://garfield.fandom.com;https://static.wikia.nocookie.net/garfield/images/5/57/Rottweiler.jpg/revision/latest?cb=20140208050239;0;0;0;797
+Gargoyles · Wiki;192;0;0;0;https://gargoyles.fandom.com;https://static.wikia.nocookie.net/gargoyles/images/9/9f/FTBrooklyn.png/revision/latest?cb=20170601134445;0;0;0;192
+Garten of Banban · Wiki;77;0;0;0;https://gartenofbanban.fandom.com;https://static.wikia.nocookie.net/gartenofbanban/images/3/3b/Jumbo_Josh_Monster.png/revision/latest?cb=20250220142858;0;0;0;77
+Genshin Impact · Wiki;3250;0;0;0;https://genshin-impact.fandom.com;https://static.wikia.nocookie.net/gensin-impact/images/d/de/Closed_Beta_Test_2_Promotional_Artwork.png/revision/latest?cb=20231117095254;0;0;0;3250
+Godzilla · Kaiju;718;0;0;0;https://godzilla.fandom.com;https://static.wikia.nocookie.net/godzilla/images/c/cd/Baragon_%28BvF%29.png/revision/latest?cb=20160430170954;0;0;0;718
+Granblue Fantasy · Wiki;5;0;0;0;https://granblue.fandom.com;https://static.wikia.nocookie.net/granblue/images/f/f1/Albert_A.png/revision/latest?cb=20160912182455;0;0;0;5
+Gravity Falls · Wiki;281;0;0;0;https://gravityfalls.fandom.com;https://static.wikia.nocookie.net/gravityfalls/images/0/08/S1e3_dipper%27s_keen_powers_of_observation.png/revision/latest?cb=20240514023236;0;0;0;281
+Grow a Garden · Wiki;452;0;0;0;https://growagarden.fandom.com;https://static.wikia.nocookie.net/growagarden/images/6/6b/BunnyPet.png/revision/latest?cb=20260527102649;0;0;0;452
+Guilty Gear · Wiki;99;0;0;0;https://guiltygear.fandom.com;https://static.wikia.nocookie.net/guilty-gear/images/4/49/BridgetsUncle.png/revision/latest?cb=20221124234010;0;0;0;99
+Hades · Wiki;172;0;0;0;https://hades.fandom.com;https://static.wikia.nocookie.net/hades_gamepedia_en/images/8/88/Achilles.png/revision/latest?cb=20181210043913;0;0;0;172
+Haikyuu!! · Wiki;262;0;0;0;https://haikyuu.fandom.com;https://static.wikia.nocookie.net/haikyuu/images/a/a5/Daichi_s4-e11-2.png/revision/latest?cb=20200519171030;0;0;0;262
+Halo · Wiki;505;0;0;0;https://halo.fandom.com;https://static.wikia.nocookie.net/halo/images/e/e6/H2A_Gravemind.png/revision/latest?cb=20150501124536;0;0;0;505
+Hamtaro · Wiki;241;0;0;0;https://hamtaro.fandom.com;https://static.wikia.nocookie.net/hamtaro/images/2/25/BossN2.png/revision/latest?cb=20210415205705;0;0;0;241
+Hatchimals · Wiki;92;0;0;0;https://hatchimals.fandom.com;https://static.wikia.nocookie.net/hatchimals/images/5/57/Full3.jpg/revision/latest?cb=20170103005508;0;0;0;92
+Hazbin Hotel · Wiki;71;0;0;0;https://hazbinhotel.fandom.com;https://static.wikia.nocookie.net/hazbinhotel/images/7/7a/New_Angel_Render.png/revision/latest?cb=20240411113427;0;0;0;71
+He-Man · Wiki;1501;0;0;0;https://he-man.fandom.com;https://static.wikia.nocookie.net/heman/images/0/05/Princeadam.jpg/revision/latest?cb=20150201232303;0;0;0;1501
+Hello Kitty and Sanrio · Wiki;795;0;0;0;https://hellokitty.fandom.com;https://static.wikia.nocookie.net/hellokitty/images/b/b1/List-badtzmaru-1.png/revision/latest?cb=20250927221332;0;0;0;795
+Hello Neighbor · Wiki;91;0;0;0;https://hello-neighbor.fandom.com;https://static.wikia.nocookie.net/hello-neighbor/images/8/8a/Capture.png/revision/latest?cb=20161119204308;0;0;0;91
+Hero Factory · Wiki;148;0;0;0;https://herofactory.fandom.com;https://static.wikia.nocookie.net/herofactory/images/2/29/The_Drone_in_HD.png/revision/latest?cb=20211220135250;0;0;0;148
+Hey Arnold! · Wiki;297;0;0;0;https://heyarnold.fandom.com;https://static.wikia.nocookie.net/heyarnold/images/5/55/Hey_Arnold_boys_promo_art.jpg/revision/latest?cb=20160829013428;0;0;0;297
+Honkai Impact 3rd · Wiki;160;0;0;0;https://honkaiimpact3.fandom.com;https://static.wikia.nocookie.net/honkaiimpact3_gamepedia_en/images/d/db/Bronya_Zaychik_%28Profile%29.jpg/revision/latest?cb=20250121180404;0;0;0;160
+Honkai Star Rail · Wiki;870;0;0;0;https://honkai-star-rail.fandom.com;https://static.wikia.nocookie.net/houkai-star-rail/images/8/8e/Second_Closed_Beta_Wallpaper.png/revision/latest?cb=20250725220428;0;0;0;870
+Honor of Kings · Wiki;115;0;0;0;https://honor-of-kings.fandom.com;https://static.wikia.nocookie.net/honor-of-kings/images/0/02/Agudo-circle-big.png/revision/latest?cb=20250205051806;0;0;0;115
+Hotel Transylvania · Wiki;295;0;0;0;https://hoteltransylvania.fandom.com;https://static.wikia.nocookie.net/hoteltransylvania/images/f/f6/Screenshot_2017-01-09-15-31-53_1_1.jpg/revision/latest?cb=20170110104203;0;0;0;295
+How to Train Your Dragon · Wiki;2159;0;0;0;https://howtotrainyourdragon.fandom.com;https://static.wikia.nocookie.net/howtotrainyourdragon/images/4/4c/Basic_Brown_Dragon_Books.png/revision/latest?cb=20151010025432;0;0;0;2159
+Hunter x Hunter · Wiki;463;0;0;0;https://hunterxhunter.fandom.com;https://static.wikia.nocookie.net/hunterxhunter/images/0/05/Hunter_Association_logo.png/revision/latest?cb=20180405075402;0;0;0;463
+Ice Age · Wiki;244;0;0;0;https://iceage.fandom.com;https://static.wikia.nocookie.net/iceage/images/a/af/Ellie_ice_age_4.png/revision/latest?cb=20160614202718;0;0;0;244
+Idle Heroes · Wiki;132;0;0;0;https://idleheroes.fandom.com;https://static.wikia.nocookie.net/idleheroes/images/5/5e/Baade-10.png/revision/latest?cb=20170822204721;0;0;0;132
+Inazuma Eleven · Wiki;3446;0;0;0;https://inazuma-eleven.fandom.com;https://static.wikia.nocookie.net/inazuma-eleven/images/6/6f/Endou_Mamoru.png/revision/latest?cb=20171215142244;0;0;0;3446
+Incredibox · Wiki;1;0;0;0;https://incredibox.fandom.com;https://static.wikia.nocookie.net/incredibox/images/7/7b/Choir_kenny.svg/revision/latest?cb=20250403125731;0;0;0;1
+Infinity Train · Wiki;154;0;0;0;https://infinity-train.fandom.com;https://static.wikia.nocookie.net/infinity-train/images/1/11/Atticus_Render.png/revision/latest?cb=20231022154120;0;0;0;154
+Jak and Daxter · Wiki;74;0;0;0;https://jakanddaxter.fandom.com;https://static.wikia.nocookie.net/jakanddaxter/images/2/20/Jak_from_TPL_render.png/revision/latest?cb=20190113043425;0;0;0;74
+Jimmy Neutron · Wiki;301;0;0;0;https://jimmyneutron.fandom.com;https://static.wikia.nocookie.net/jimmyneutron/images/e/e9/Cindy-Vortex-Flim.webp/revision/latest?cb=20221229190411;0;0;0;301
+Johnny Bravo · Wiki;84;0;0;0;https://johnnybravo.fandom.com;https://static.wikia.nocookie.net/johnnybravo/images/b/b4/Johnny_Bravo_%28character%29.png/revision/latest?cb=20250901153533;0;0;0;84
+JoJo · Wiki;317;0;0;0;https://jojo.fandom.com;https://static.wikia.nocookie.net/jjba/images/1/17/DioBPflww.png/revision/latest?cb=20241115011651;0;0;0;317
+Jujutsu Kaisen · Wiki;42;0;0;0;https://jujutsu-kaisen.fandom.com;https://static.wikia.nocookie.net/jujutsu-kaisen/images/c/cf/Kinji_Hakari_%28Anime%29.png/revision/latest?cb=20251230185947;0;0;0;42
+Kick Buttowski · Wiki;133;0;0;0;https://kickbuttowski.fandom.com;https://static.wikia.nocookie.net/kickbuttowski/images/7/7e/Brad_Buttowski.png/revision/latest?cb=20190712093317;0;0;0;133
+Kim Possible · Wiki;111;0;0;0;https://kimpossible.fandom.com;https://static.wikia.nocookie.net/kimpossible/images/0/0c/Professor-Dementor-Mugshot.png/revision/latest?cb=20121106213036;0;0;0;111
+King of Fighters · Wiki;765;0;0;0;https://snk.fandom.com;https://static.wikia.nocookie.net/snk/images/5/54/Alba-kofmi2.jpg/revision/latest?cb=20140519205808;0;0;0;765
+King of the Hill · Wiki;875;0;0;0;https://kingofthehill.fandom.com;https://static.wikia.nocookie.net/kingofthehill/images/4/48/ScreenHunter_08_Dec._18_19.21.jpg/revision/latest?cb=20111219012226;0;0;0;875
+Kingdom Hearts · Wiki;1;0;0;0;https://kingdomhearts.fandom.com;https://static.wikia.nocookie.net/kingdomhearts/images/a/ab/Nick_and_Judy_KHIV_Still.jpg/revision/latest?cb=20261211045014;0;0;0;1
+Kirby · Wiki;209;0;0;0;https://kirby.fandom.com;https://static.wikia.nocookie.net/kirby/images/2/29/KSA_Adeleine.png/revision/latest?cb=20180706071347&path-prefix=en;0;0;0;209
+Klonoa · Wiki;78;0;0;0;https://klonoa.fandom.com;https://static.wikia.nocookie.net/klonoa/images/7/7c/Klonoa1_Design.png/revision/latest?cb=20220213045403;0;0;0;78
+Kung Fu Panda · Wiki;433;0;0;0;https://kungfupanda.fandom.com;https://static.wikia.nocookie.net/kungfupanda/images/1/1e/Master_Antelope_Spirit.jpeg/revision/latest?cb=20240420031144;0;0;0;433
+L.O.L. Surprise! · Wiki;899;0;0;0;https://lolsurprise.fandom.com;https://static.wikia.nocookie.net/lolsurprise/images/5/53/M-033_hammy_tide.jpg/revision/latest?cb=20190517011644;0;0;0;899
+Lalaloopsy · Wiki;312;0;0;0;https://lalaloopsyland.fandom.com;https://static.wikia.nocookie.net/lalaloopsyland/images/7/7f/Pillow_Featherbed_-_large_core_doll.jpg/revision/latest?cb=20140916164814;0;0;0;312
+Langrisser · Wiki;236;0;0;0;https://langrisser.fandom.com;https://static.wikia.nocookie.net/langrisser_gamepedia_en/images/2/2f/Card_Head_Aaron.png/revision/latest?cb=20260130184716;0;0;0;236
+League of Legends · Wiki;908;0;0;0;https://leagueoflegends.fandom.com;https://static.wikia.nocookie.net/leagueoflegends/images/4/4e/LoL_Battle.jpg/revision/latest?cb=20181130190333;0;0;0;908
+Legend of the Five Rings · Cards;4815;0;0;0;https://l5r.fandom.com;https://static.wikia.nocookie.net/l5r/images/e/e8/Agasha_Miyoshi-card.jpg/revision/latest?cb=20170716185123;0;0;0;4815
+Legends of Chima · Wiki;3567;0;0;0;https://ninjago.fandom.com;https://static.wikia.nocookie.net/ninjago/images/a/a6/Acidicus_current.png/revision/latest?cb=20210427145159;0;0;0;3567
+Lilo & Stitch · Wiki;25;0;0;0;https://liloandstitch.fandom.com;https://static.wikia.nocookie.net/stitchipediaalilostitch/images/c/c8/Leroy_%26_Stitch_-_The_Experiments_group_shot.png/revision/latest?cb=20210517041406;0;0;0;25
+LittleBigPlanet · Wiki;186;0;0;0;https://littlebigplanet.fandom.com;https://static.wikia.nocookie.net/littlebigplanet/images/1/1d/King.png/revision/latest?cb=20221212050609;0;0;0;186
+Looney Tunes · Wiki;437;0;0;0;https://looneytunes.fandom.com;https://static.wikia.nocookie.net/looneytunes/images/5/5e/Babs.jpeg/revision/latest?cb=20160303203558;0;0;0;437
+Lucky Luke · Wiki;79;0;0;0;https://luckyluke.fandom.com;https://static.wikia.nocookie.net/luckyluke/images/4/49/Revb.jpg/revision/latest?cb=20191206051417;0;0;0;79
+Madagascar · Wiki;300;0;0;0;https://madagascar.fandom.com;https://static.wikia.nocookie.net/penguinsofmadagascar/images/b/bf/Alice-transparent.png/revision/latest?cb=20181101140602;0;0;0;300
+Magi-Nation · Cards;140;0;0;0;https://magination.fandom.com;https://static.wikia.nocookie.net/magination/images/a/ac/Aegris_VS.jpg/revision/latest?cb=20150321195648;0;0;0;140
+Mario Enemies · Wiki;2666;0;0;0;https://mario.fandom.com;https://static.wikia.nocookie.net/mario/images/a/a8/Army1.jpg/revision/latest?cb=20110602011724;0;0;0;2666
+Marvel Contest of Champions · Wiki;466;0;0;0;https://marvel-contestofchampions.fandom.com;https://static.wikia.nocookie.net/marvel-contestofchampions/images/f/ff/Black_Bolt_portrait.png/revision/latest?cb=20150830060831;0;0;0;466
+Marvel Rivals · Wiki;155;0;0;0;https://marvelrivals.fandom.com;https://static.wikia.nocookie.net/marvel-rivals/images/e/e0/Marvel_Rivals_Roster_2027.jpg/revision/latest?cb=20261231172026;0;0;0;155
+Mass Effect · Wiki;579;0;0;0;https://masseffect.fandom.com;https://static.wikia.nocookie.net/masseffect/images/6/6e/ME_ashley_charshot.png/revision/latest?cb=20210620044329;0;0;0;579
+Medabots · Wiki;13;0;0;0;https://medabots.fandom.com;https://static.wikia.nocookie.net/medabots/images/a/ae/WRC_-_Egypt_-_Patra_and_Cleobattler.png/revision/latest?cb=20120306160127;0;0;0;13
+Mega Man · Wiki;1327;0;0;0;https://megaman.fandom.com;https://static.wikia.nocookie.net/megaman/images/7/77/GunSolEX_chip_artwork_copy.jpg/revision/latest?cb=20230514112424;0;0;0;1327
+MetaZoo · Cards;215;0;0;0;https://metazoo.fandom.com;https://static.wikia.nocookie.net/metazoo/images/0/0e/Bigfoot_GNFT.jpeg/revision/latest?cb=20230731193622;0;0;0;215
+Metroid · Wiki;722;0;0;0;https://metroid.fandom.com;https://static.wikia.nocookie.net/metroid/images/0/0a/Dark_Samus_MP3_Artwork.png/revision/latest?cb=20210904174347;0;0;0;722
+Miraculous · Wiki;255;0;0;0;https://miraculousladybug.fandom.com;https://static.wikia.nocookie.net/lady-bug/images/a/ad/Rena_Rouge_%28S6%29_Square.png/revision/latest?cb=20250509183652;0;0;0;255
+Mitos y Leyendas · Cards;7914;0;0;0;https://myl.fandom.com;https://static.wikia.nocookie.net/myl-tcg/images/8/81/Abc%C3%A1n.png/revision/latest?cb=20200819021650&path-prefix=es;0;0;0;7914
+Mob Psycho 100 · Wiki;33;0;0;0;https://mob-psycho-100.fandom.com;https://static.wikia.nocookie.net/mob-psycho-100/images/c/c4/AratakaReigenPortrait.png/revision/latest?cb=20190307222411;0;0;0;33
+Mobile Legends · Wiki;226;0;0;0;https://mobile-legends.fandom.com;https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Hero021-portrait.png/revision/latest?cb=20251110110543;0;0;0;226
+Monkie Kid · Wiki;144;0;0;0;https://legomonkiekid.fandom.com;https://static.wikia.nocookie.net/legomonkiekid/images/f/fd/Screenshot_20200518-100005.png/revision/latest?cb=20201128235204;0;0;0;144
+Monster High · Wiki;386;0;0;0;https://monsterhigh.fandom.com;https://static.wikia.nocookie.net/monsterhigh/images/d/d4/Why_Do_Ghouls_Fall_in_Love_-_three_smooth_clouds.jpg/revision/latest?cb=20120626071645;0;0;0;386
+Monster Hunter · Wiki;175;0;0;0;https://monsterhunter.fandom.com;https://static.wikia.nocookie.net/monsterhunter/images/e/ed/MH_Size_Chart.jpg/revision/latest?cb=20090909001548;0;0;0;175
+Monster Jam · Wiki;57;0;0;0;https://monsterjam.fandom.com;https://static.wikia.nocookie.net/monsterjam/images/3/38/Grave-Digger_07.jpg/revision/latest?cb=20111107202644;0;0;0;57
+Monster Rancher · Wiki;1250;0;0;0;https://monster-rancher.fandom.com;https://static.wikia.nocookie.net/monster-rancher/images/b/bf/Akihabana.png/revision/latest?cb=20160701054246;0;0;0;1250
+Monster Strike · Wiki;1737;0;0;0;https://monster-strike-enjp.fandom.com;https://static.wikia.nocookie.net/monster-strike-enjp/images/9/9f/1533.png/revision/latest?cb=20170121044808;0;0;0;1737
+Mortal Kombat · Wiki;263;0;0;0;https://mortalkombat.fandom.com;https://static.wikia.nocookie.net/mkwikia/images/2/28/Chamaleon.png/revision/latest?cb=20110414224153;0;0;0;263
+Moshi Monsters · Wiki;241;0;0;0;https://moshimonsters.fandom.com;https://static.wikia.nocookie.net/moshimonsters/images/d/de/Angel2.png/revision/latest?cb=20140711142127;0;0;0;241
+Muppets · Wiki;5755;0;0;0;https://muppet.fandom.com;https://static.wikia.nocookie.net/muppet/images/2/2a/African_Masks_photo.jpg/revision/latest?cb=20150626140900;0;0;0;5755
+Murder Drones · Wiki;54;0;0;0;https://murder-drones.fandom.com;https://static.wikia.nocookie.net/murder-drones/images/f/fb/Image_%2813%29.png/revision/latest?cb=20250419155523;0;0;0;54
+My Hero Academia · Wiki;190;0;0;0;https://myheroacademia.fandom.com;https://static.wikia.nocookie.net/bokunoheroacademia/images/4/48/Airjet_Hero_Costume_%28Rising%29.png/revision/latest?cb=20191226084628;0;0;0;190
+My Little Pony · Wiki;504;0;0;0;https://mlp.fandom.com;https://static.wikia.nocookie.net/mlp/images/8/89/Doc_still_looking_at_X-ray_S2E16.png/revision/latest?cb=20160527153101;0;0;0;504
+My Singing Monsters · Wiki;740;0;0;0;https://mysingingmonsters.fandom.com;https://static.wikia.nocookie.net/mysingingmonsters/images/f/f9/DrumplerIdle.gif/revision/latest?cb=20240916024847;0;0;0;740
+Naruto · Wiki;1006;0;0;0;https://naruto.fandom.com;https://static.wikia.nocookie.net/naruto/images/0/09/Akamaru_p1.png/revision/latest?cb=20140705090523;0;0;0;1006
+Nier · Wiki;153;0;0;0;https://nier.fandom.com;https://static.wikia.nocookie.net/nier/images/4/42/Geppetto.jpg/revision/latest?cb=20120602222239;0;0;0;153
+Nikke · Wiki;269;0;0;0;https://nikke-goddess-of-victory-international.fandom.com;https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/4/48/Andersen_FB.png/revision/latest?cb=20261109182857;0;0;0;269
+Ninjago · Wiki;11;0;0;0;https://ninjago.fandom.com;https://static.wikia.nocookie.net/ninjago/images/f/f6/Hayley.png/revision/latest?cb=20230816215824;0;0;0;11
+Noddy · Wiki;70;0;0;0;https://noddy.fandom.com;https://static.wikia.nocookie.net/noddy/images/7/7f/Big-Ears_2016.jpeg/revision/latest?cb=20250612021508;0;0;0;70
+Numberblocks · Wiki;294;0;0;0;https://numberblocks.fandom.com;https://static.wikia.nocookie.net/numberblocks/images/a/a8/4B65C778-CD00-4B42-9C2B-6C6283FFFA5F.jpeg.png/revision/latest?cb=20251019235521;0;0;0;294
+Octonauts · Wiki;294;0;0;0;https://octonauts.fandom.com;https://static.wikia.nocookie.net/octonauts/images/5/5e/Captain_Barnacles_21H1_%28B590%29.png/revision/latest?cb=20260517104358;0;0;0;294
+Octopath Traveler · Wiki;358;0;0;0;https://octopathtraveler.fandom.com;https://static.wikia.nocookie.net/octopath-traveler/images/7/7f/Omniscient_Eye_%28Full%29.gif/revision/latest?cb=20250428155025;0;0;0;358
+Okami · Wiki;115;0;0;0;https://okami.fandom.com;https://static.wikia.nocookie.net/okami/images/f/fb/Amaterasu_main_artwork.png/revision/latest?cb=20171114222839;0;0;0;115
+Old School RuneScape · Wiki;6862;0;0;0;https://oldschool.runescape.wiki;https://oldschool.runescape.wiki/images/Abyssal_demon.png?5e1ed;0;0;0;6862
+One Piece · Wiki;558;0;0;0;https://onepiece.fandom.com;https://static.wikia.nocookie.net/onepiece/images/6/6b/Guilty_Jury_Portrait.png/revision/latest?cb=20240624230201;0;0;0;558
+One-Punch Man · Wiki;285;0;0;0;https://onepunchman.fandom.com;https://static.wikia.nocookie.net/onepunchman/images/e/e8/Beast_King_Anime_Profile.png/revision/latest?cb=20151018181037;0;0;0;285
+Onmyoji · Wiki;280;0;0;0;https://onmyoji.fandom.com;https://static.wikia.nocookie.net/onmyoji/images/8/8e/404skin1.png/revision/latest?cb=20170402202542;0;0;0;280
+Overwatch · Wiki;373;0;0;0;https://overwatch.fandom.com;https://static.wikia.nocookie.net/overwatch_gamepedia/images/6/63/OW2_Tracer.png/revision/latest?cb=20241102134907;0;0;0;373
+Pac-Man · Wiki;214;0;0;0;https://pacman.fandom.com;https://static.wikia.nocookie.net/pacman/images/4/41/Img_clyde_02.png/revision/latest?cb=20260522021241;0;0;0;214
+Paladins · Wiki;694;0;0;0;https://paladins.fandom.com;https://static.wikia.nocookie.net/paladins_gamepedia/images/6/67/Banner_Ruckus.png/revision/latest?cb=20191124141350;0;0;0;694
+PAW Patrol · Wiki;382;0;0;0;https://pawpatrol.fandom.com;https://static.wikia.nocookie.net/paw-patrol/images/a/ac/Bettina.png/revision/latest?cb=20131124153447;0;0;0;382
+Peppa Pig · Wiki;208;0;0;0;https://peppapig.fandom.com;https://static.wikia.nocookie.net/peppapig/images/6/61/Delphine_Donkey.png/revision/latest?cb=20240414051355;0;0;0;208
+Pepper Ann · Wiki;47;0;0;0;https://pepperann.fandom.com;https://static.wikia.nocookie.net/pepperann/images/2/2d/Lydia_Pearson.png/revision/latest?cb=20160415170342;0;0;0;47
+Persona · Wiki;2660;0;0;0;https://megamitensei.fandom.com;https://static.wikia.nocookie.net/megamitensei/images/3/3e/Q2_Navigators.jpg/revision/latest?cb=20240202013555;0;0;0;2660
+Phineas and Ferb · Wiki;826;0;0;0;https://phineasandferb.fandom.com;https://static.wikia.nocookie.net/phineasandferb/images/1/10/Agent_D.JPG/revision/latest?cb=20170604193346;0;0;0;826
+Piggy · Wiki;533;0;0;0;https://piggy.fandom.com;https://static.wikia.nocookie.net/roblox-piggy-wikia/images/4/42/AngelBetterGraphics.png/revision/latest?cb=20240725062019;0;0;0;533
+Pikmin · Wiki;12;0;0;0;https://www.pikminwiki.com;https://pikmin.wiki.gallery/images/4/46/Hocotate_ship_P2_art.png;0;0;0;12
+Pingu · Wiki;94;0;0;0;https://pingu.fandom.com;https://static.wikia.nocookie.net/pingu/images/8/8b/Pingj.jpg/revision/latest?cb=20250923200446;0;0;0;94
+Pixar · Wiki;1224;0;0;0;https://pixar.fandom.com;https://static.wikia.nocookie.net/pixar/images/6/6d/Woody%27s_new_look_shown_in_Hong_Kong..png/revision/latest?cb=20230221222050;0;0;0;1224
+Plants vs. Zombies · Wiki;1608;0;0;0;https://plantsvszombies.fandom.com;https://static.wikia.nocookie.net/plantsvszombies/images/7/77/Aspearagus-animated.gif/revision/latest?cb=20130521145655;0;0;0;1608
+Pokémon anime · Wiki;3379;0;0;0;https://bulbapedia.bulbagarden.net;https://archives.bulbagarden.net/media/upload/3/3d/Almond_MPJ.png;0;0;0;3379
+Pokémon Sleep · Wiki;5;0;0;0;https://pokemon-sleep.fandom.com;https://static.wikia.nocookie.net/pokemon-sleep/images/a/a5/Pikachu_Pokemon_Sleep.png/revision/latest?cb=20230723022104;0;0;0;5
+Pokémon Trainers · Wiki;4977;0;0;0;https://pokemon.fandom.com;https://static.wikia.nocookie.net/pokemon/images/7/76/Ash_anime_The_Beginning.png/revision/latest?cb=20110507193331;0;0;0;4977
+Poppy Playtime · Wiki;856;0;0;0;https://poppy-playtime.fandom.com;https://static.wikia.nocookie.net/pplaytime/images/a/a0/Elliot_Ludwig_small.jpeg/revision/latest?cb=20260318032742;0;0;0;856
+Pororo · Wiki;56;0;0;0;https://pororo.fandom.com;https://static.wikia.nocookie.net/pororo/images/5/56/PipiScreenshot.jpeg/revision/latest?cb=20210310134303;0;0;0;56
+Postman Pat · Wiki;90;0;0;0;https://postmanpat.fandom.com;https://static.wikia.nocookie.net/postmanpat/images/8/83/PostmanPattheMovie10.jpg/revision/latest?cb=20140205152418;0;0;0;90
+Powerpuff Girls · Wiki;560;0;0;0;https://powerpuffgirls.fandom.com;https://static.wikia.nocookie.net/powerpuff/images/4/40/Ace_Transparent_Image.png/revision/latest?cb=20260710032520;0;0;0;560
+Princess Connect! Re:Dive · Wiki;136;0;0;0;https://princess-connect.fandom.com;https://static.wikia.nocookie.net/princess-connect/images/9/97/Chika_%28game%29.png/revision/latest?cb=20180219102940;0;0;0;136
+Professor Layton · Wiki;21;0;0;0;https://layton.fandom.com;https://static.wikia.nocookie.net/layton/images/7/70/PolicemanUpscaledAL.png/revision/latest?cb=20220307190929;0;0;0;21
+Puzzle & Dragons · PAD Wiki;1914;0;0;0;https://pad.fandom.com;https://static.wikia.nocookie.net/pad/images/b/bd/Pet005.png/revision/latest?cb=20130620044413;0;0;0;1914
+Rabbids · Wiki;292;0;0;0;https://rabbids.fandom.com;https://static.wikia.nocookie.net/ravingrabbids/images/d/dc/Rabbid_TVParty_Render.png/revision/latest?cb=20261118222200;0;0;0;292
+Raid Shadow Legends · Wiki;303;0;0;0;https://raidshadowlegends.fandom.com;https://static.wikia.nocookie.net/raidshadowlegends/images/7/71/Chevalier_60.png/revision/latest?cb=20221026213419;0;0;0;303
+Rainbow Friends · Wiki;28;0;0;0;https://rainbowfriends.fandom.com;https://static.wikia.nocookie.net/wikirainbowfriends/images/7/7e/Green_improvedrender.png/revision/latest?cb=20240929173247;0;0;0;28
+Rainbow High · Wiki;249;0;0;0;https://rainbow-high.fandom.com;https://static.wikia.nocookie.net/rainbow-high/images/6/6d/Amethyst_Rae_Picture.png/revision/latest?cb=20230208151237;0;0;0;249
+Ratchet & Clank · Wiki;189;0;0;0;https://ratchetandclank.fandom.com;https://static.wikia.nocookie.net/ratchet/images/4/43/Jak_from_SP_skin.png/revision/latest?cb=20250721205049;0;0;0;189
+Re:Zero · Wiki;92;0;0;0;https://rezero.fandom.com;https://static.wikia.nocookie.net/rezero/images/2/24/Bordeaux_Zellgef_Anime.png/revision/latest?cb=20160619185519;0;0;0;92
+Recess · Wiki;162;0;0;0;https://recess.fandom.com;https://static.wikia.nocookie.net/recess/images/b/ba/Spinelli_%282%29.png/revision/latest?cb=20150602163836;0;0;0;162
+Redwall · Wiki;556;0;0;0;https://redwall.fandom.com;https://static.wikia.nocookie.net/redwall/images/f/f3/Abbotcedric.jpg/revision/latest?cb=20211128151703;0;0;0;556
+Regular Show · Wiki;357;0;0;0;https://regularshow.fandom.com;https://static.wikia.nocookie.net/theregularshow/images/d/dd/Benson_2024.PNG/revision/latest?cb=20261011005855;0;0;0;357
+Reverse: 1999 · Wiki;103;0;0;0;https://reverse1999.fandom.com;https://static.wikia.nocookie.net/reverse1999/images/2/2d/Druvis_III.png/revision/latest?cb=20230517100314;0;0;0;103
+Rick and Morty · Wiki;1051;0;0;0;https://rickandmorty.fandom.com;https://static.wikia.nocookie.net/rickandmorty/images/0/01/Annie.png/revision/latest?cb=20160923152636;0;0;0;1051
+Rilakkuma · Wiki;9;0;0;0;https://rilakkuma.fandom.com;https://static.wikia.nocookie.net/rilakkuma/images/4/4f/Korilakkuma.jpg/revision/latest?cb=20130402174344;0;0;0;9
+Rio · Wiki;138;0;0;0;https://rio.fandom.com;https://static.wikia.nocookie.net/rio/images/9/91/Mainpage_Navmap_Thumb_-_Blu.jpg/revision/latest?cb=20130924144616;0;0;0;138
+Robocar Poli · Wiki;44;0;0;0;https://robocarpoli.fandom.com;https://static.wikia.nocookie.net/robocarpoli/images/d/d0/Rescue-team01.png/revision/latest?cb=20220110131738;0;0;0;44
+Rugrats · Wiki;1542;0;0;0;https://rugrats.fandom.com;https://static.wikia.nocookie.net/rugrats/images/1/19/Angelica_Pickles.png/revision/latest?cb=20221101150926;0;0;0;1542
+Sailor Moon · Wiki;92;0;0;0;https://sailormoon.fandom.com;https://static.wikia.nocookie.net/sailormoon/images/2/23/Morga_-_Anime.png/revision/latest?cb=20200825093700;0;0;0;92
+Saint Seiya · Wiki;648;0;0;0;https://saintseiya.fandom.com;https://static.wikia.nocookie.net/saintseiya/images/2/21/Acheron_Charon345.png/revision/latest?cb=20140604035351;0;0;0;648
+Samurai Jack · Wiki;291;0;0;0;https://samuraijack.fandom.com;https://static.wikia.nocookie.net/samuraijack/images/f/f0/AKU.png/revision/latest?cb=20231210171526;0;0;0;291
+Scooby-Doo · Wiki;7522;0;0;0;https://scoobydoo.fandom.com;https://static.wikia.nocookie.net/scoobydoo/images/6/60/Blue_Scarab.png/revision/latest?cb=20230312135702;0;0;0;7522
+Shadowverse · Cards;3293;0;0;0;https://shadowverse.fandom.com;https://static.wikia.nocookie.net/shadowverse/images/8/89/Adamantium_Bird.png/revision/latest?cb=20171006182239;0;0;0;3293
+Shantae · Wiki;132;0;0;0;https://shantae.fandom.com;https://static.wikia.nocookie.net/shantae/images/2/26/Sky_Seven_Sirens_Portrait_1.png/revision/latest?cb=20200531163126;0;0;0;132
+Shaun the Sheep · Wiki;69;0;0;0;https://shaunthesheep.fandom.com;https://static.wikia.nocookie.net/shaunthesheep/images/e/eb/Shaun.png/revision/latest?cb=20160427172317;0;0;0;69
+Shin-chan · Wiki;1;0;0;0;https://crayonshinchan.fandom.com;https://static.wikia.nocookie.net/crayonshinchan/images/b/b3/Pan_%28CSC-SDAOOF%29.png/revision/latest?cb=20210115173252;0;0;0;1
+Shopkins · Wiki;1256;0;0;0;https://shopkins.fandom.com;https://static.wikia.nocookie.net/shopkins/images/e/eb/SPKS1_FruitnVeg-AppleBlossom.png/revision/latest?cb=20170523235330;0;0;0;1256
+Shovel Knight · Wiki;94;0;0;0;https://shovelknight.fandom.com;https://static.wikia.nocookie.net/shovelknight/images/d/d9/Black_Knight_Treasure_Trove.png/revision/latest?cb=20180901211329;0;0;0;94
+Shrek · Wiki;511;0;0;0;https://shrek.fandom.com;https://static.wikia.nocookie.net/shrek/images/8/80/Arthur_transparent.png/revision/latest?cb=20250110173626;0;0;0;511
+Sing · Wiki;126;0;0;0;https://sing.fandom.com;https://static.wikia.nocookie.net/singmovie/images/7/75/SING2_cg-s_buster_01.png/revision/latest?cb=20211229014413;0;0;0;126
+Skullgirls · Wiki;86;0;0;0;https://skullgirls.fandom.com;https://static.wikia.nocookie.net/skullgirls/images/0/0d/Filia_action_shot_SGE.png/revision/latest?cb=20150930024528;0;0;0;86
+Skylanders · Wiki;1544;0;0;0;https://skylanders.fandom.com;https://static.wikia.nocookie.net/skylanders/images/c/c4/290px-Boomer_Promo.jpg/revision/latest?cb=20170326191733;0;0;0;1544
+Slime Rancher · Wiki;123;0;0;0;https://slimerancher.fandom.com;https://static.wikia.nocookie.net/slimerancher/images/e/ef/ButtonDocile.png/revision/latest?cb=20190622015447;0;0;0;123
+Slugterra · Wiki;279;0;0;0;https://slugterra.fandom.com;https://static.wikia.nocookie.net/slugterra/images/9/9a/Slugterra.png/revision/latest?cb=20130330195101;0;0;0;279
+Sly Cooper · Wiki;68;0;0;0;https://slycooper.fandom.com;https://static.wikia.nocookie.net/sly/images/a/a8/Sly_Cooper_from_Thieves_in_Time.png/revision/latest?cb=20160922180857;0;0;0;68
+Smiling Friends · Wiki;164;0;0;0;https://smilingfriends.fandom.com;https://static.wikia.nocookie.net/smiling-friends/images/9/9f/Charlie_%28SF%29.png/revision/latest?cb=20240204175345;0;0;0;164
+Smite · Wiki;130;0;0;0;https://smite.fandom.com;https://static.wikia.nocookie.net/smite_gamepedia/images/a/a2/T_Hel_Default_Card.png/revision/latest?cb=20131009101245;0;0;0;130
+Smurfs · Wiki;857;0;0;0;https://smurfs.fandom.com;https://static.wikia.nocookie.net/smurfs/images/9/9c/Poet.PNG/revision/latest?cb=20250803151909;0;0;0;857
+Sonic · Wiki;812;0;0;0;https://sonic.fandom.com;https://static.wikia.nocookie.net/sonic/images/9/9f/SpaceColonyARKShadowGenerationsInGame.jpg/revision/latest?cb=20260607142726;0;0;0;812
+Soulcalibur · Wiki;1594;0;0;0;https://soulcalibur.fandom.com;https://static.wikia.nocookie.net/soulcalibur/images/2/22/Astaroth-soulcalibur6-artwork-by-takuji-kawano.png/revision/latest?cb=20210608044844;0;0;0;1594
+South Park · Wiki;1957;0;0;0;https://southpark.fandom.com;https://static.wikia.nocookie.net/southpark/images/a/ac/Baahir-abdul.png/revision/latest?cb=20160405213237;0;0;0;1957
+Splatoon · Wiki;144;0;0;0;//splatoonwiki.org;https://cdn.wikimg.net/en/splatoonwiki/images/c/c7/S3_Hotlantis_exterior.jpg;0;0;0;144
+SpongeBob SquarePants · Wiki;2010;0;0;0;https://spongebob.fandom.com;https://static.wikia.nocookie.net/spongebob/images/2/23/Mermaid_Teenagers.png/revision/latest?cb=20230926162137;0;0;0;2010
+Spore · Wiki;1249;0;0;0;https://spore.fandom.com;https://static.wikia.nocookie.net/spore/images/6/62/CRE_Ace-21073065_ful.png/revision/latest?cb=20220724081314;0;0;0;1249
+Sprunki · Wiki;1;0;0;0;https://incredibox-sprunki.fandom.com;https://static.wikia.nocookie.net/incredibox-sprunki/images/4/48/MossSprunki.jpg/revision/latest?cb=20241101011057;0;0;0;1
+Spy x Family · Wiki;61;0;0;0;https://spy-x-family.fandom.com;https://static.wikia.nocookie.net/spy-x-family9171/images/f/ff/Anya_Forger_Anime.png/revision/latest?cb=20230112004645;0;0;0;61
+Spyro · Wiki;494;0;0;0;https://spyro.fandom.com;https://static.wikia.nocookie.net/spyro/images/7/7d/Agent_9_PS1.jpg/revision/latest?cb=20181011180557;0;0;0;494
+Star Fox · Wiki;433;0;0;0;https://starfox.fandom.com;https://static.wikia.nocookie.net/starfox/images/a/a4/Fox_McCloud_2026.png/revision/latest?cb=20260511030208;0;0;0;433
+Star Wars Galaxy of Heroes · Wiki;77;0;0;0;https://star-wars-galaxy-of-heroes.fandom.com;https://static.wikia.nocookie.net/star-wars-galaxy-of-heroes/images/d/dc/Ahsoka_Tano.jpeg/revision/latest?cb=20200813140401;0;0;0;77
+StarCraft · Wiki;730;0;0;0;https://starcraft.fandom.com;https://static.wikia.nocookie.net/starcraft/images/8/8c/BattlecruiserHurricane_SC2_DevRend1.jpg/revision/latest?cb=20100812174944;0;0;0;730
+Stardew Valley · Wiki;4;0;0;0;//stardewvalleywiki.com/Dusty;https://stardewvalleywiki.com/mediawiki/images/en/d/d3/Dusty3.png;0;0;0;4
+Steven Universe · Wiki;176;0;0;0;https://steven-universe.fandom.com;https://static.wikia.nocookie.net/steven-universe/images/f/f0/CrystalGemsStar.png/revision/latest?cb=20191215022409;0;0;0;176
+Strawberry Shortcake · Wiki;119;0;0;0;https://strawberryshortcake.fandom.com;https://static.wikia.nocookie.net/strawberryshortcake/images/4/4d/Custard_01.png/revision/latest?cb=20251220171150;0;0;0;119
+Street Fighter · Wiki;74;0;0;0;https://streetfighter.fandom.com;https://static.wikia.nocookie.net/streetfighter/images/0/02/Death.jpg/revision/latest?cb=20160804152102;0;0;0;74
+Subway Surfers · Wiki;326;0;0;0;https://subwaysurf.fandom.com;https://static.wikia.nocookie.net/subwaysurf/images/4/41/Brody1.png/revision/latest?cb=20251121065301;0;0;0;326
+Summoners War · Wiki;16;0;0;0;https://summonerswar.fandom.com;https://static.wikia.nocookie.net/summoners-war-sky-arena/images/d/d8/9425.png/revision/latest?cb=20200410012927;0;0;0;16
+Super Mario · Wiki;1779;0;0;0;https://www.mariowiki.com;https://mario.wiki.gallery/images/7/7b/Fryguy_SMA_artwork.jpg;0;0;0;1779
+Sword Art Online · Wiki;43;0;0;0;https://swordartonline.fandom.com;https://static.wikia.nocookie.net/swordartonline/images/1/11/Azurika.png/revision/latest?cb=20181117225612;0;0;0;43
+Sylvanian Families · Wiki;798;0;0;0;https://sylvanianfamilies.fandom.com;https://static.wikia.nocookie.net/sylvanian/images/7/70/Celebrations_Grey_Rabbit_Family_dolls.jpg/revision/latest?cb=20190405065411;0;0;0;798
+Teen Titans · Wiki;259;0;0;0;https://teentitans.fandom.com;https://static.wikia.nocookie.net/teentitans/images/c/c1/Beast_Boy.png/revision/latest?cb=20261015131050;0;0;0;259
+Tekken · Wiki;10;0;0;0;https://tekken.fandom.com;https://static.wikia.nocookie.net/tekken/images/4/40/Ruby2.png/revision/latest?cb=20171105083303&path-prefix=en;0;0;0;10
+Teletubbies · Wiki;298;0;0;0;https://teletubbies.fandom.com;https://static.wikia.nocookie.net/telletubbies/images/3/33/Teletubbies_10th_Anniversary_Character_Icons.jpg/revision/latest?cb=20230702021023;0;0;0;298
+Terraria · Wiki;31;0;0;0;https://terraria.wiki.gg;https://terraria.wiki.gg/images/Happiness_chart.png?4b1a34;0;0;0;31
+The Amazing Digital Circus · Wiki;33;0;0;0;https://tadc.fandom.com;https://static.wikia.nocookie.net/tadc/images/0/0a/Gloink.png/revision/latest?cb=20231111220419;0;0;0;33
+The Amazing World of Gumball · Wiki;302;0;0;0;https://theamazingworldofgumball.fandom.com;https://static.wikia.nocookie.net/theamazingworldofgumball/images/a/af/S2Joe.png/revision/latest?cb=20261014172750;0;0;0;302
+The Battle Cats · Wiki;735;0;0;0;https://battle-cats.fandom.com;https://static.wikia.nocookie.net/battle-cats/images/2/27/Akechi_mitsuhide_tf_teaser.png/revision/latest?cb=20261003172749;0;0;0;735
+The Croods · Wiki;255;0;0;0;https://the-croods.fandom.com;https://static.wikia.nocookie.net/the-croods/images/a/aa/Belt_OoO.png/revision/latest?cb=20130227021217;0;0;0;255
+The Elder Scrolls · Wiki;13958;0;0;0;https://elderscrolls.fandom.com;https://static.wikia.nocookie.net/elderscrolls/images/d/d7/Statue_akatosh.jpg/revision/latest?cb=20100202215234;0;0;0;13958
+The Fairly OddParents · Wiki;3589;0;0;0;https://fairlyoddparents.fandom.com;https://static.wikia.nocookie.net/fairlyoddparents/images/4/46/ChannelChasersPt1-016.jpg/revision/latest?cb=20110912223330&path-prefix=en;0;0;0;3589
+The Loud House · Wiki;528;0;0;0;https://theloudhouse.fandom.com;https://static.wikia.nocookie.net/theloudhouse/images/4/49/S1E01A_ARGGH%21_logo.jpg/revision/latest?cb=20160627230545;0;0;0;528
+The Owl House · Wiki;132;0;0;0;https://theowlhouse.fandom.com;https://static.wikia.nocookie.net/the-owl-house/images/d/da/Eda_Season_3.png/revision/latest?cb=20230418043118;0;0;0;132
+The Simpsons · Wiki;5114;0;0;0;https://simpsons.fandom.com;https://static.wikia.nocookie.net/simpsons/images/8/88/Abigail.png/revision/latest?cb=20171117042551;0;0;0;5114
+The Wild Thornberrys · Wiki;131;0;0;0;https://wildthornberrys.fandom.com;https://static.wikia.nocookie.net/wildthornberrys/images/1/1e/Darwin1.png/revision/latest?cb=20251015181454;0;0;0;131
+Thomas & Friends · Wiki;708;0;0;0;https://ttte.fandom.com;https://static.wikia.nocookie.net/ttte/images/a/af/TheGreenBus.png/revision/latest?cb=20140605163859;0;0;0;708
+Tiny Toon Adventures · Wiki;399;0;0;0;https://tinytoons.fandom.com;https://static.wikia.nocookie.net/tinytoons/images/5/51/Model_babs_color.jpg/revision/latest?cb=20090127042547;0;0;0;399
+TMNT · Wiki;3380;0;0;0;https://turtlepedia.fandom.com;https://static.wikia.nocookie.net/tmnt/images/3/30/KrangsAndroid-Featured-Fortnite.png/revision/latest?cb=20250426230212;0;0;0;3380
+Tokyo Ghoul · Wiki;41;0;0;0;https://tokyoghoul.fandom.com;https://static.wikia.nocookie.net/tokyoghoul/images/6/69/Koma_manga.png/revision/latest?cb=20150617022441;0;0;0;41
+Tom and Jerry · Wiki;1068;0;0;0;https://tomandjerry.fandom.com;https://static.wikia.nocookie.net/tomandjerry/images/1/18/Barnacle_Paul.png/revision/latest?cb=20261106200215;0;0;0;1068
+Touhou · Wiki;136;0;0;0;https://touhou.fandom.com;https://static.wikia.nocookie.net/touhou/images/f/f0/Th105Alice.png/revision/latest?cb=20170807085954;0;0;0;136
+Transformers · Wiki;2515;0;0;0;https://transformers.fandom.com;https://static.wikia.nocookie.net/transformers/images/2/22/IMG_6721.PNG/revision/latest?cb=20170312233706;0;0;0;2515
+Trolls · Wiki;401;0;0;0;https://trolls.fandom.com;https://static.wikia.nocookie.net/trolls/images/c/c5/Image_of_branch2.png/revision/latest?cb=20221102080027;0;0;0;401
+Undertale · Wiki;29;0;0;0;https://undertale.fandom.com;https://static.wikia.nocookie.net/undertale/images/f/f7/Mysteryman_screenshot_upside_down.png/revision/latest?cb=20160404072808;0;0;0;29
+Vampire Survivors · Wiki;161;0;0;0;https://vampire-survivors.fandom.com;https://static.wikia.nocookie.net/vampire-survivors/images/0/0c/Select-Antonio.png/revision/latest?cb=20250113032400;0;0;0;161
+W.I.T.C.H. · Wiki;199;0;0;0;https://witch.fandom.com;https://static.wikia.nocookie.net/witch/images/6/64/W.I.T.C.H._S02E16_%2828%29.png/revision/latest?cb=20201116082849;0;0;0;199
+Wakfu · Wiki;24;0;0;0;https://wakfu.fandom.com;https://static.wikia.nocookie.net/wakfu/images/9/9a/Madagaskan.png/revision/latest?cb=20250208004842;0;0;0;24
+Wallace and Gromit · Wiki;72;0;0;0;https://wallaceandgromit.fandom.com;https://static.wikia.nocookie.net/wallaceandgromit/images/a/aa/How_you_doing_Gromit%3F.webp/revision/latest?cb=20260225163101;0;0;0;72
+Wander Over Yonder · Wiki;287;0;0;0;https://wanderoveryonder.fandom.com;https://static.wikia.nocookie.net/woy/images/5/56/Wander_Over_Yonder_dff.png/revision/latest?cb=20250516181334;0;0;0;287
+Warcraft · Wiki;22285;0;0;0;https://wowpedia.fandom.com;https://static.wikia.nocookie.net/wowpedia/images/8/8e/Shadowlands_creation_screen_for_new_players.jpg/revision/latest?cb=20201010200555;0;0;0;22285
+Warframe · Wiki;1040;0;0;0;https://warframe.fandom.com;https://static.wikia.nocookie.net/warframe/images/e/e3/AshFull.png/revision/latest?cb=20250209020055;0;0;0;1040
+Warrior Cats · Wiki;181;0;0;0;https://warriors.fandom.com;https://static.wikia.nocookie.net/warriors/images/4/4d/Badgerfang.FG-3.png/revision/latest?cb=20251106232354;0;0;0;181
+We Bare Bears · Wiki;328;0;0;0;https://webarebears.fandom.com;https://static.wikia.nocookie.net/webarebears/images/f/ff/Badger.png/revision/latest?cb=20150817154457;0;0;0;328
+Webkinz · Wiki;3;0;0;0;https://webkinz.fandom.com;https://static.wikia.nocookie.net/webkinz/images/2/2b/Zehe.png/revision/latest?cb=20210503165119;0;0;0;3
+Weiss Schwarz · Cards;1119;0;0;0;https://weissschwarz.fandom.com;https://static.wikia.nocookie.net/weissschwarz/images/4/48/A20021_I1.jpg/revision/latest?cb=20110517164359;0;0;0;1119
+Winx · Wiki;1339;0;0;0;https://winx.fandom.com;https://static.wikia.nocookie.net/winx/images/5/52/Aisha_S8E09.png/revision/latest?cb=20210128135514;0;0;0;1339
+WIXOSS · Cards;4146;0;0;0;https://wixoss.fandom.com;https://static.wikia.nocookie.net/selector-wixoss/images/6/6a/WX01-029.jpg/revision/latest?cb=20210114214953;0;0;0;4146
+Wuthering Waves · Wiki;701;0;0;0;https://wutheringwaves.fandom.com;https://static.wikia.nocookie.net/wutheringwaves/images/7/70/Rover_1.png/revision/latest?cb=20240420140302;0;0;0;701
+Xenoblade · Wiki;20;0;0;0;https://xenoblade.fandom.com;https://static.wikia.nocookie.net/xenoblade/images/6/6b/Zanza.png/revision/latest?cb=20140525111128;0;0;0;20
+Yo-kai Watch · Wiki;1578;0;0;0;https://yokaiwatch.fandom.com;https://static.wikia.nocookie.net/yokaiwatch/images/8/8f/Kemushi-otoko.png/revision/latest?cb=20170322034858;0;0;0;1578
+Yu-Gi-Oh! Characters · Wiki;2609;0;0;0;https://yugioh.fandom.com;https://static.wikia.nocookie.net/yugioh/images/a/a8/Anacis.jpg/revision/latest?cb=20070616193428;0;0;0;2609
+Yu Yu Hakusho · Wiki;211;0;0;0;https://yuyuhakusho.fandom.com;https://static.wikia.nocookie.net/yuyuhakusho/images/3/38/Hiei_%282018_OVA%29_1.png/revision/latest?cb=20230707051533;0;0;0;211
+Zelda · Wiki;1539;0;0;0;https://zelda.fandom.com;https://static.wikia.nocookie.net/zelda_gamepedia_en/images/4/49/MM_Anju_Artwork.png/revision/latest?cb=20100517134851;0;0;0;1539
+Zig & Sharko · Wiki;177;0;0;0;https://zigandsharko.fandom.com;https://static.wikia.nocookie.net/zigandsharko/images/1/15/Bernies_transformation.gif/revision/latest?cb=20250420083016;0;0;0;177
+Zoids · Wiki;516;0;0;0;https://zoids.fandom.com;https://static.wikia.nocookie.net/zoids/images/8/8d/Aquadon_prehysterical_box_front.jpg/revision/latest?cb=20210615111056;0;0;0;516
+Zootopia · Wiki;500;0;0;0;https://zootopia.fandom.com;https://static.wikia.nocookie.net/zootopia/images/5/5d/InfoBucky.png/revision/latest?cb=20230823170431;0;0;0;500
